@@ -1,0 +1,3247 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ModelInfo version="1.1" guid="{6e1f4a30-4b0c-4c51-9a7e-3d1c0f400a02}">
+	<LODS>
+		<LOD minSize="60" ModelFile="x0_DH8D_ext.gltf"/>
+		<LOD minSize="25" ModelFile="x1_DH8D_ext.gltf"/>
+		<LOD minSize="8" ModelFile="x2_DH8D_ext.gltf"/>
+		<LOD ModelFile="x3_DH8D_ext.gltf"/>
+	</LODS>
+	<Behaviors>
+		<Include ModelBehaviorFile="Asobo\Common.xml"/>
+		<Include ModelBehaviorFile="Asobo\Generic.xml"/>
+		<Include ModelBehaviorFile="Asobo\Generic\FX.xml"/>
+		<Component ID="DH8D_X_ANIMATIONS">
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_wiperL_anim</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_WIPER_L_POS) 100 * 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_wiperL_blade_anim</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_WIPER_L_POS) 100 * 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_wiperR_anim</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_WIPER_R_POS) 100 * 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_wiperR_blade_anim</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_WIPER_R_POS) 100 * 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_aileronL_anim</ANIM_NAME>
+				<ANIM_CODE>(A:AILERON POSITION, position) 50 * 50 + 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_aileronR_anim</ANIM_NAME>
+				<ANIM_CODE>(A:AILERON POSITION, position) 50 * 50 + 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_doorC_anim</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_DOOR_P2, number) 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_doorF_anim</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_DOOR_P0, number) 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_doorLH_anim</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_DOOR_P1, number) 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_doorRF_anim</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_DOOR_BAGG_FWD) 100 * 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_doorRH_anim</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_DOOR_SVC_AFT) 100 * 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_elevator_anim</ANIM_NAME>
+				<ANIM_CODE>(A:ELEVATOR DEFLECTION PCT, percent over 100) 50 * 50 + 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_flapI_anim</ANIM_NAME>
+				<ANIM_CODE>(A:TRAILING EDGE FLAPS LEFT ANGLE, degrees) 35 / 100 * 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_flapLO_anim</ANIM_NAME>
+				<ANIM_CODE>(A:TRAILING EDGE FLAPS LEFT ANGLE, degrees) 35 / 100 * 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_flapRO_anim</ANIM_NAME>
+				<ANIM_CODE>(A:TRAILING EDGE FLAPS LEFT ANGLE, degrees) 35 / 100 * 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_GeardoorLHL_anim</ANIM_NAME>
+				<ANIM_CODE>(A:GEAR LEFT POSITION, percent) 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_GeardoorLHR_anim</ANIM_NAME>
+				<ANIM_CODE>(A:GEAR LEFT POSITION, percent) 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_GeardoorLVL_anim</ANIM_NAME>
+				<ANIM_CODE>(A:GEAR LEFT POSITION, percent) 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_GeardoorLVR_anim</ANIM_NAME>
+				<ANIM_CODE>(A:GEAR LEFT POSITION, percent) 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_GeardoorNHL_anim</ANIM_NAME>
+				<ANIM_CODE>(A:GEAR CENTER POSITION, percent) 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_GeardoorNHR_anim</ANIM_NAME>
+				<ANIM_CODE>(A:GEAR CENTER POSITION, percent) 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_GeardoorNVL_anim</ANIM_NAME>
+				<ANIM_CODE>(A:GEAR CENTER POSITION, percent) 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_GeardoorNVR_anim</ANIM_NAME>
+				<ANIM_CODE>(A:GEAR CENTER POSITION, percent) 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_GeardoorRHL_anim</ANIM_NAME>
+				<ANIM_CODE>(A:GEAR RIGHT POSITION, percent) 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_GeardoorRHR_anim</ANIM_NAME>
+				<ANIM_CODE>(A:GEAR RIGHT POSITION, percent) 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_GeardoorRVL_anim</ANIM_NAME>
+				<ANIM_CODE>(A:GEAR RIGHT POSITION, percent) 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_GeardoorRVR_anim</ANIM_NAME>
+				<ANIM_CODE>(A:GEAR RIGHT POSITION, percent) 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_gearF_anim</ANIM_NAME>
+				<ANIM_CODE>(A:GEAR CENTER POSITION, percent) 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_gearL1_anim</ANIM_NAME>
+				<ANIM_CODE>(A:GEAR LEFT POSITION, percent) 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_gearL2_anim</ANIM_NAME>
+				<ANIM_CODE>(A:GEAR LEFT POSITION, percent) 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_gearR1_anim</ANIM_NAME>
+				<ANIM_CODE>(A:GEAR RIGHT POSITION, percent) 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_gearR2_anim</ANIM_NAME>
+				<ANIM_CODE>(A:GEAR RIGHT POSITION, percent) 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_rudder_anim</ANIM_NAME>
+				<ANIM_CODE>(A:RUDDER POSITION, position) 50 * 50 + 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_WheelL_anim</ANIM_NAME>
+				<ANIM_CODE>(A:GEAR LEFT POSITION, percent) 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_WheelN_anim</ANIM_NAME>
+				<ANIM_CODE>(A:GEAR CENTER POSITION, percent) 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_WheelR_anim</ANIM_NAME>
+				<ANIM_CODE>(A:GEAR RIGHT POSITION, percent) 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_rudder_trail_anim</ANIM_NAME>
+				<ANIM_CODE>(A:RUDDER POSITION, position) 50 * 50 + 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_NLG_oleo_anim</ANIM_NAME>
+				<ANIM_CODE>(A:CONTACT POINT COMPRESSION:0, percent over 100) 100 * 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_NLG_steer_anim</ANIM_NAME>
+				<ANIM_CODE>(A:GEAR CENTER STEER ANGLE, degrees) -70 max 70 min 70 + 1.4 /</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_WheelN_roll_anim</ANIM_NAME>
+				<ANIM_CODE>(A:CENTER WHEEL ROTATION ANGLE, degrees) 360 % 360 + 360 % 3.6 /</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_LLG_oleo_anim</ANIM_NAME>
+				<ANIM_CODE>(A:CONTACT POINT COMPRESSION:1, percent over 100) 100 * 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_WheelL_roll_anim</ANIM_NAME>
+				<ANIM_CODE>(A:LEFT WHEEL ROTATION ANGLE, degrees) 360 % 360 + 360 % 3.6 /</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_RLG_oleo_anim</ANIM_NAME>
+				<ANIM_CODE>(A:CONTACT POINT COMPRESSION:2, percent over 100) 100 * 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_WheelR_roll_anim</ANIM_NAME>
+				<ANIM_CODE>(A:RIGHT WHEEL ROTATION ANGLE, degrees) 360 % 360 + 360 % 3.6 /</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_MLG_yoke_L_anim</ANIM_NAME>
+				<ANIM_CODE>(A:GEAR LEFT POSITION, percent) 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_MLG_tq_up_L_anim</ANIM_NAME>
+				<ANIM_CODE>(A:CONTACT POINT COMPRESSION:1, percent over 100) 100 * 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_MLG_tq_lo_L_anim</ANIM_NAME>
+				<ANIM_CODE>(A:CONTACT POINT COMPRESSION:1, percent over 100) 100 * 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_MLG_yoke_R_anim</ANIM_NAME>
+				<ANIM_CODE>(A:GEAR RIGHT POSITION, percent) 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_MLG_tq_up_R_anim</ANIM_NAME>
+				<ANIM_CODE>(A:CONTACT POINT COMPRESSION:2, percent over 100) 100 * 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_MLG_tq_lo_R_anim</ANIM_NAME>
+				<ANIM_CODE>(A:CONTACT POINT COMPRESSION:2, percent over 100) 100 * 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_NLG_sleeve_anim</ANIM_NAME>
+				<ANIM_CODE>(A:GEAR CENTER STEER ANGLE, degrees) -70 max 70 min 70 + 1.4 /</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_NLG_arm_anim</ANIM_NAME>
+				<ANIM_CODE>(A:CONTACT POINT COMPRESSION:0, percent over 100) 100 * 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_propL_anim</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_PROP_RPM1, number) 6 * (A:ANIMATION DELTA TIME, seconds) * -22 max 22 min 360 + 360 %</ANIM_CODE>
+				<ANIM_LENGTH>360</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+				<ANIM_WRAP>1</ANIM_WRAP>
+				<ANIM_DELTA>1</ANIM_DELTA>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_propL_b0_anim</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_PROP_BETA1, number) -20 - 1.1 / 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_propL_b1_anim</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_PROP_BETA1, number) -20 - 1.1 / 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_propL_b2_anim</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_PROP_BETA1, number) -20 - 1.1 / 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_propL_b3_anim</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_PROP_BETA1, number) -20 - 1.1 / 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_propL_b4_anim</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_PROP_BETA1, number) -20 - 1.1 / 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_propL_b5_anim</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_PROP_BETA1, number) -20 - 1.1 / 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_propdiscL_anim</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_PROP_RPM1, number) 6 * (A:ANIMATION DELTA TIME, seconds) * -22 max 22 min 360 + 360 %</ANIM_CODE>
+				<ANIM_LENGTH>360</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+				<ANIM_WRAP>1</ANIM_WRAP>
+				<ANIM_DELTA>1</ANIM_DELTA>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_propR_anim</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_PROP_RPM2, number) 6 * (A:ANIMATION DELTA TIME, seconds) * -22 max 22 min 360 + 360 %</ANIM_CODE>
+				<ANIM_LENGTH>360</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+				<ANIM_WRAP>1</ANIM_WRAP>
+				<ANIM_DELTA>1</ANIM_DELTA>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_propR_b0_anim</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_PROP_BETA2, number) -20 - 1.1 / 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_propR_b1_anim</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_PROP_BETA2, number) -20 - 1.1 / 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_propR_b2_anim</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_PROP_BETA2, number) -20 - 1.1 / 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_propR_b3_anim</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_PROP_BETA2, number) -20 - 1.1 / 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_propR_b4_anim</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_PROP_BETA2, number) -20 - 1.1 / 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_propR_b5_anim</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_PROP_BETA2, number) -20 - 1.1 / 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_propdiscR_anim</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_PROP_RPM2, number) 6 * (A:ANIMATION DELTA TIME, seconds) * -22 max 22 min 360 + 360 %</ANIM_CODE>
+				<ANIM_LENGTH>360</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+				<ANIM_WRAP>1</ANIM_WRAP>
+				<ANIM_DELTA>1</ANIM_DELTA>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_spoilerLI_anim</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_SPLR_LI, number) 100 * 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_spoilerLO_anim</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_SPLR_LO, number) 100 * 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_spoilerRI_anim</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_SPLR_RI, number) 100 * 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_spoilerRO_anim</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_SPLR_RO, number) 100 * 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_GeardoorL_plug" Node="X_GeardoorL_plug">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(A:GEAR LEFT POSITION, percent) 3 &lt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_GeardoorR_plug" Node="X_GeardoorR_plug">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(A:GEAR RIGHT POSITION, percent) 3 &lt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_glass_cockpit" Node="X_glass_cockpit">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(A:CAMERA STATE, enum) 2 !=</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_GND_chock_N" Node="X_GND_chock_N">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_GND_CHOCKS) 0 &gt; (A:SIM ON GROUND, bool) and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_GND_chock_L" Node="X_GND_chock_L">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_GND_CHOCKS) 0 &gt; (A:SIM ON GROUND, bool) and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_GND_chock_R" Node="X_GND_chock_R">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_GND_CHOCKS) 0 &gt; (A:SIM ON GROUND, bool) and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_GND_gpu" Node="X_GND_gpu">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_GPU_AC) 0 &gt; (A:SIM ON GROUND, bool) and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_GeardoorLVL_rod" Node="X_GeardoorLVL_rod">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(A:GEAR LEFT POSITION, percent) 99 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_GeardoorLVR_rod" Node="X_GeardoorLVR_rod">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(A:GEAR LEFT POSITION, percent) 99 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_GeardoorNHL_rod" Node="X_GeardoorNHL_rod">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(A:GEAR CENTER POSITION, percent) 99 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_GeardoorNHR_rod" Node="X_GeardoorNHR_rod">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(A:GEAR CENTER POSITION, percent) 99 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_GeardoorRVL_rod" Node="X_GeardoorRVL_rod">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(A:GEAR RIGHT POSITION, percent) 99 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_GeardoorRVR_rod" Node="X_GeardoorRVR_rod">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(A:GEAR RIGHT POSITION, percent) 99 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_GeardoorLHL_in" Node="X_GeardoorLHL_in">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(A:GEAR LEFT POSITION, percent) 0 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_GeardoorLHR_in" Node="X_GeardoorLHR_in">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(A:GEAR LEFT POSITION, percent) 0 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_GeardoorLVL_in" Node="X_GeardoorLVL_in">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(A:GEAR LEFT POSITION, percent) 0 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_GeardoorLVR_in" Node="X_GeardoorLVR_in">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(A:GEAR LEFT POSITION, percent) 0 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_GeardoorNHL_in" Node="X_GeardoorNHL_in">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(A:GEAR CENTER POSITION, percent) 0 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_GeardoorNHR_in" Node="X_GeardoorNHR_in">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(A:GEAR CENTER POSITION, percent) 0 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_GeardoorNVL_in" Node="X_GeardoorNVL_in">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(A:GEAR CENTER POSITION, percent) 0 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_GeardoorNVR_in" Node="X_GeardoorNVR_in">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(A:GEAR CENTER POSITION, percent) 0 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_GeardoorRHL_in" Node="X_GeardoorRHL_in">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(A:GEAR RIGHT POSITION, percent) 0 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_GeardoorRHR_in" Node="X_GeardoorRHR_in">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(A:GEAR RIGHT POSITION, percent) 0 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_GeardoorRVL_in" Node="X_GeardoorRVL_in">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(A:GEAR RIGHT POSITION, percent) 0 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_GeardoorRVR_in" Node="X_GeardoorRVR_in">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(A:GEAR RIGHT POSITION, percent) 0 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_MLG_bayeq_L" Node="X_MLG_bayeq_L">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(A:GEAR LEFT POSITION, percent) 0 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_MLG_bayeq_R" Node="X_MLG_bayeq_R">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(A:GEAR RIGHT POSITION, percent) 0 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_propL_b0" Node="X_propL_b0">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_PROP_DRAW1, number) 400 &lt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_propL_b1" Node="X_propL_b1">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_PROP_DRAW1, number) 400 &lt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_propL_b2" Node="X_propL_b2">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_PROP_DRAW1, number) 400 &lt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_propL_b3" Node="X_propL_b3">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_PROP_DRAW1, number) 400 &lt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_propL_b4" Node="X_propL_b4">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_PROP_DRAW1, number) 400 &lt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_propL_b5" Node="X_propL_b5">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_PROP_DRAW1, number) 400 &lt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_propL_spinner" Node="X_propL_spinner">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_PROP_DRAW1, number) 400 &lt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_propL_spinner_run" Node="X_propL_spinner_run">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_PROP_DRAW1, number) 400 &lt; !</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_propdiscL" Node="X_propdiscL">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_PROP_DRAW1, number) 750 &lt; !</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_propR_b0" Node="X_propR_b0">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_PROP_DRAW2, number) 400 &lt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_propR_b1" Node="X_propR_b1">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_PROP_DRAW2, number) 400 &lt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_propR_b2" Node="X_propR_b2">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_PROP_DRAW2, number) 400 &lt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_propR_b3" Node="X_propR_b3">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_PROP_DRAW2, number) 400 &lt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_propR_b4" Node="X_propR_b4">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_PROP_DRAW2, number) 400 &lt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_propR_b5" Node="X_propR_b5">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_PROP_DRAW2, number) 400 &lt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_propR_spinner" Node="X_propR_spinner">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_PROP_DRAW2, number) 400 &lt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_propR_spinner_run" Node="X_propR_spinner_run">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_PROP_DRAW2, number) 400 &lt; !</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_propdiscR" Node="X_propdiscR">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_PROP_DRAW2, number) 750 &lt; !</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_LDG_appr_off" Node="X_LDG_appr_off">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_LDG_LT_L) 0.5 &lt; (L:DH8D_OPT_LDG_HAL, number) 0.5 &lt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_LDG_appr_on" Node="X_LDG_appr_on">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_LDG_LT_L) 0.5 &gt; (L:DH8D_OPT_LDG_HAL, number) 0.5 &lt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_LDG_flare_off" Node="X_LDG_flare_off">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_LDG_LT_R) 0.5 &lt; (L:DH8D_OPT_LDG_HAL, number) 0.5 &lt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_LDG_flare_on" Node="X_LDG_flare_on">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_LDG_LT_R) 0.5 &gt; (L:DH8D_OPT_LDG_HAL, number) 0.5 &lt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		
+		<Component ID="VIS_X_DIRT_REGULAR" Node="X_DIRT_REGULAR">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(A:REGULAR DIRT PCT, percent over 100) 0.005 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_DIRT_REGULAR_fade</ANIM_NAME>
+				<ANIM_CODE>(A:REGULAR DIRT PCT, percent over 100) 100 * 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_DIRT_RUNWAY" Node="X_DIRT_RUNWAY">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(A:RUNWAY DIRT PCT, percent over 100) 0.005 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_DIRT_RUNWAY_fade</ANIM_NAME>
+				<ANIM_CODE>(A:RUNWAY DIRT PCT, percent over 100) 100 * 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+		</Component>
+		<Component ID="EMI_X_TIP_lamp_red" Node="X_TIP_lamp_red">
+			<UseTemplate Name="ASOBO_GT_Material_Emissive_Code">
+				<DONT_OVERRIDE_BASE_EMISSIVE>True</DONT_OVERRIDE_BASE_EMISSIVE>
+				<EMISSIVE_CODE>(A:LIGHT POTENTIOMETER:52, percent over 100) 0 max 1 min</EMISSIVE_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="EMI_X_TIP_lamp_green" Node="X_TIP_lamp_green">
+			<UseTemplate Name="ASOBO_GT_Material_Emissive_Code">
+				<DONT_OVERRIDE_BASE_EMISSIVE>True</DONT_OVERRIDE_BASE_EMISSIVE>
+				<EMISSIVE_CODE>(A:LIGHT POTENTIOMETER:52, percent over 100) 0 max 1 min</EMISSIVE_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="EMI_X_TIP_lens" Node="X_TIP_lens">
+			<UseTemplate Name="ASOBO_GT_Material_Emissive_Code">
+				<DONT_OVERRIDE_BASE_EMISSIVE>True</DONT_OVERRIDE_BASE_EMISSIVE>
+				<EMISSIVE_CODE>(A:LIGHT POTENTIOMETER:52, percent over 100) 0 max 1 min</EMISSIVE_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="EMI_X_DET_lens_nacelle_L" Node="X_DET_lens_nacelle_L">
+			<UseTemplate Name="ASOBO_GT_Material_Emissive_Code">
+				<DONT_OVERRIDE_BASE_EMISSIVE>True</DONT_OVERRIDE_BASE_EMISSIVE>
+				<EMISSIVE_CODE>(A:LIGHT POTENTIOMETER:58, percent over 100) 0 max 1 min</EMISSIVE_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="EMI_X_DET_lens_nacelle_R" Node="X_DET_lens_nacelle_R">
+			<UseTemplate Name="ASOBO_GT_Material_Emissive_Code">
+				<DONT_OVERRIDE_BASE_EMISSIVE>True</DONT_OVERRIDE_BASE_EMISSIVE>
+				<EMISSIVE_CODE>(A:LIGHT POTENTIOMETER:59, percent over 100) 0 max 1 min</EMISSIVE_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="EMI_X_NLG_taxilens" Node="X_NLG_taxilens">
+			<UseTemplate Name="ASOBO_GT_Material_Emissive_Code">
+				<DONT_OVERRIDE_BASE_EMISSIVE>True</DONT_OVERRIDE_BASE_EMISSIVE>
+				<EMISSIVE_CODE>(A:LIGHT POTENTIOMETER:57, percent over 100) 0 max 1 min</EMISSIVE_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_LAMP_NAV_T" Node="X_LAMP_NAV_T">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(A:LIGHT POTENTIOMETER:52, percent over 100) 0.02 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_LAMP_NAV_T2" Node="X_LAMP_NAV_T2">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(A:LIGHT POTENTIOMETER:44, percent over 100) 0.02 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_LAMP_BCN" Node="X_LAMP_BCN">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(A:LIGHT POTENTIOMETER:50, percent over 100) 0.02 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_LAMP_STB" Node="X_LAMP_STB">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(A:LIGHT POTENTIOMETER:51, percent over 100) 0.02 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<!-- PBR-EXT end -->
+		<Component ID="DH8D_NOSEDOORS">
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_NOSEDOOR_LU_anim</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_NOSEDOOR_LU) 100 * 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_NOSEDOOR_LL_anim</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_NOSEDOOR_LL) 100 * 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_NOSEDOOR_RU_anim</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_NOSEDOOR_RU) 100 * 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_NOSEDOOR_RL_anim</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_NOSEDOOR_RL) 100 * 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_NOSEDOOR_LU_in" Node="X_NOSEDOOR_LU_in">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_NOSEDOOR_LU) 0.002 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_NOSEBAY_LU" Node="X_NOSEBAY_LU">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_NOSEDOOR_LU) 0.002 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_DIRT_REGULAR_NLU" Node="X_DIRT_REGULAR_NLU">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(A:REGULAR DIRT PCT, percent over 100) 0.005 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_NOSEDOOR_LL_in" Node="X_NOSEDOOR_LL_in">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_NOSEDOOR_LL) 0.002 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_NOSEBAY_LL" Node="X_NOSEBAY_LL">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_NOSEDOOR_LL) 0.002 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_DIRT_REGULAR_NLL" Node="X_DIRT_REGULAR_NLL">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(A:REGULAR DIRT PCT, percent over 100) 0.005 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_NOSEDOOR_RU_in" Node="X_NOSEDOOR_RU_in">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_NOSEDOOR_RU) 0.002 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_NOSEBAY_RU" Node="X_NOSEBAY_RU">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_NOSEDOOR_RU) 0.002 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_DIRT_REGULAR_NRU" Node="X_DIRT_REGULAR_NRU">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(A:REGULAR DIRT PCT, percent over 100) 0.005 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_NOSEDOOR_RL_in" Node="X_NOSEDOOR_RL_in">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_NOSEDOOR_RL) 0.002 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_NOSEBAY_RL" Node="X_NOSEBAY_RL">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_NOSEDOOR_RL) 0.002 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_DIRT_REGULAR_NRL" Node="X_DIRT_REGULAR_NRL">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(A:REGULAR DIRT PCT, percent over 100) 0.005 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_propL_blur0" Node="X_propL_blur0">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_PROP_DRAW1, number) 400 &lt; ! (L:DH8D_PROP_DRAW1, number) 470 &lt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_propL_blur1" Node="X_propL_blur1">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_PROP_DRAW1, number) 470 &lt; ! (L:DH8D_PROP_DRAW1, number) 540 &lt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_propL_blur2" Node="X_propL_blur2">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_PROP_DRAW1, number) 540 &lt; ! (L:DH8D_PROP_DRAW1, number) 610 &lt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_propL_blur3" Node="X_propL_blur3">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_PROP_DRAW1, number) 610 &lt; ! (L:DH8D_PROP_DRAW1, number) 690 &lt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_propL_blur4" Node="X_propL_blur4">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_PROP_DRAW1, number) 690 &lt; ! (L:DH8D_PROP_DRAW1, number) 750 &lt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_propL_blur5" Node="X_propL_blur5">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_PROP_DRAW1, number) 750 &lt; ! (L:DH8D_PROP_DRAW1, number) 790 &lt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_propL_blur6" Node="X_propL_blur6">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_PROP_DRAW1, number) 790 &lt; ! (L:DH8D_PROP_DRAW1, number) 825 &lt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_propR_blur0" Node="X_propR_blur0">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_PROP_DRAW2, number) 400 &lt; ! (L:DH8D_PROP_DRAW2, number) 470 &lt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_propR_blur1" Node="X_propR_blur1">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_PROP_DRAW2, number) 470 &lt; ! (L:DH8D_PROP_DRAW2, number) 540 &lt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_propR_blur2" Node="X_propR_blur2">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_PROP_DRAW2, number) 540 &lt; ! (L:DH8D_PROP_DRAW2, number) 610 &lt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_propR_blur3" Node="X_propR_blur3">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_PROP_DRAW2, number) 610 &lt; ! (L:DH8D_PROP_DRAW2, number) 690 &lt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_propR_blur4" Node="X_propR_blur4">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_PROP_DRAW2, number) 690 &lt; ! (L:DH8D_PROP_DRAW2, number) 750 &lt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_propR_blur5" Node="X_propR_blur5">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_PROP_DRAW2, number) 750 &lt; ! (L:DH8D_PROP_DRAW2, number) 790 &lt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_propR_blur6" Node="X_propR_blur6">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_PROP_DRAW2, number) 790 &lt; ! (L:DH8D_PROP_DRAW2, number) 825 &lt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="DH8D_SIDE_LIDS">
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_SIDE_DC_anim</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_GPU_DC) 0 &gt; (A:SIM ON GROUND, bool) and 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_SIDE_ICOM_anim</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_GPU_DC) 0 &gt; (A:SIM ON GROUND, bool) and 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_SIDE_DC_in" Node="X_SIDE_DC_in">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_GPU_DC) 0 &gt; (A:SIM ON GROUND, bool) and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_SIDE_ICOM_in" Node="X_SIDE_ICOM_in">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_GPU_DC) 0 &gt; (A:SIM ON GROUND, bool) and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_SIDE_bay" Node="X_SIDE_bay">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_GPU_DC) 0 &gt; (A:SIM ON GROUND, bool) and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_SIDE_cable" Node="X_SIDE_cable">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_GPU_DC) 0 &gt; (A:SIM ON GROUND, bool) and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_GND_gpu_dc" Node="X_GND_gpu_dc">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_GPU_DC) 0 &gt; (A:SIM ON GROUND, bool) and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="DH8D_SIDE_LOCK">
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_SIDE_LOCK_anim</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_NOSE_LOCK_POS, number)</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_SIDE_LOCK_in" Node="X_SIDE_LOCK_in">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_NOSE_LOCK_POS, number) 0.2 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_SIDE_LOCK_bay" Node="X_SIDE_LOCK_bay">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_NOSE_LOCK_POS, number) 0.2 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_SIDE_HANDLE" Node="X_SIDE_HANDLE">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_DOOR_H0, number) 0.02 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_SIDE_HANDLE_arm" Node="X_SIDE_HANDLE_arm">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_DOOR_H0, number) 0.02 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="DH8D_GPU_AC_LID">
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_GPU_AC_anim</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_GPU_AC) 0 &gt; (A:SIM ON GROUND, bool) and 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_GPU_AC_in" Node="X_GPU_AC_in">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_GPU_AC) 0 &gt; (A:SIM ON GROUND, bool) and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_GPU_AC_bay" Node="X_GPU_AC_bay">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_GPU_AC) 0 &gt; (A:SIM ON GROUND, bool) and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_DIRT_RUNWAY_GAC" Node="X_DIRT_RUNWAY_GAC">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(A:RUNWAY DIRT PCT, percent over 100) 0.005 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="DH8D_REFUEL_PANEL">
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_RFL_DOOR_anim</ANIM_NAME>
+				<ANIM_CODE>(E:ABSOLUTE TIME, seconds) s0 (L:DH8D_RFL_DOOR_T, number) - 0 max 0.1 min 1.400 / sp1 l0 (&gt;L:DH8D_RFL_DOOR_T, number) (L:DH8D_RFL_DOOR, number) 0 &gt; (L:DH8D_RFL_DOOR_P, number) - l1 min l1 neg max (L:DH8D_RFL_DOOR_P, number) + (&gt;L:DH8D_RFL_DOOR_P, number) (L:DH8D_RFL_DOOR_P, number) 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_RFL_SEL_anim</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_RFL_SEL, number) 2 + 25 * 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>400</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_RFL_SW1_anim</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_RFL_SW1, number) 50 * 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>900</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_RFL_SW2_anim</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_RFL_SW2, number) 50 * 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>900</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_RFL_INCR_anim</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_RFL_INCR, number) 1 + 50 * 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>900</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_RFL_TEST_anim</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_RFL_TEST, number) 1 + 50 * 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>900</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_RFL_R1A_anim</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_RFL_R4, number) 0 == if{ 0 } els{ (L:DH8D_RFL_R1, number) 32768 / flr 32 % s0 0 == if{ 18 } els{ (L:DH8D_RFL_R1, number) 1048576 / flr 32 % 2 == if{ l0 18 + } els{ l0 } } } 4 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_RFL_R1B_anim</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_RFL_R4, number) 0 == if{ 0 } els{ (L:DH8D_RFL_R1, number) 1024 / flr 32 % s0 0 == if{ 18 } els{ l0 } } 4 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_RFL_R1C_anim</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_RFL_R4, number) 0 == if{ 0 } els{ (L:DH8D_RFL_R1, number) 32 / flr 32 % s0 0 == if{ (L:DH8D_RFL_R1, number) 32 % 1 == if{ 23 } els{ 18 } } els{ l0 } } 4 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_RFL_R2A_anim</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_RFL_R4, number) 0 == if{ 0 } els{ (L:DH8D_RFL_R2, number) 32768 / flr 32 % s0 0 == if{ 18 } els{ (L:DH8D_RFL_R2, number) 1048576 / flr 32 % 2 == if{ l0 18 + } els{ l0 } } } 4 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_RFL_R2B_anim</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_RFL_R4, number) 0 == if{ 0 } els{ (L:DH8D_RFL_R2, number) 1024 / flr 32 % s0 0 == if{ 18 } els{ l0 } } 4 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_RFL_R2C_anim</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_RFL_R4, number) 0 == if{ 0 } els{ (L:DH8D_RFL_R2, number) 32 / flr 32 % s0 0 == if{ (L:DH8D_RFL_R2, number) 32 % 1 == if{ 23 } els{ 18 } } els{ l0 } } 4 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_RFL_R3A_anim</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_RFL_R4, number) 0 == if{ 0 } els{ (L:DH8D_RFL_R3, number) 32768 / flr 32 % s0 0 == if{ 18 } els{ (L:DH8D_RFL_R3, number) 1048576 / flr 32 % 2 == if{ l0 18 + } els{ l0 } } } 4 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_RFL_R3B_anim</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_RFL_R4, number) 0 == if{ 0 } els{ (L:DH8D_RFL_R3, number) 1024 / flr 32 % s0 0 == if{ 18 } els{ l0 } } 4 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_RFL_R3C_anim</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_RFL_R4, number) 0 == if{ 0 } els{ (L:DH8D_RFL_R3, number) 32 / flr 32 % s0 0 == if{ (L:DH8D_RFL_R3, number) 32 % 1 == if{ 23 } els{ 18 } } els{ l0 } } 4 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_RFL_R4_anim</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_RFL_R4, number) 4 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_RFL" Node="X_RFL">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_RFL_DOOR_P, number) 0.002 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_RFL_HOSE" Node="X_RFL_HOSE">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_RFL_HOSE, number) 0 &gt; (A:SIM ON GROUND, bool) and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="EMI_X_RFL_LT_MV" Node="X_RFL_LT_MV">
+			<UseTemplate Name="ASOBO_GT_Material_Emissive_Code">
+				<EMISSIVE_CODE>(L:DH8D_RFL_LT, number) 1 / flr 2 % (L:DH8D_LT_DAY, number) 0.375 max 1 min *</EMISSIVE_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="EMI_X_RFL_LT_SO1" Node="X_RFL_LT_SO1">
+			<UseTemplate Name="ASOBO_GT_Material_Emissive_Code">
+				<EMISSIVE_CODE>(L:DH8D_RFL_LT, number) 2 / flr 2 % (L:DH8D_LT_DAY, number) 0.375 max 1 min *</EMISSIVE_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="EMI_X_RFL_LT_SO2" Node="X_RFL_LT_SO2">
+			<UseTemplate Name="ASOBO_GT_Material_Emissive_Code">
+				<EMISSIVE_CODE>(L:DH8D_RFL_LT, number) 4 / flr 2 % (L:DH8D_LT_DAY, number) 0.375 max 1 min *</EMISSIVE_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="EMI_X_RFL_LT_DV1" Node="X_RFL_LT_DV1">
+			<UseTemplate Name="ASOBO_GT_Material_Emissive_Code">
+				<EMISSIVE_CODE>(L:DH8D_RFL_LT, number) 8 / flr 2 % (L:DH8D_LT_DAY, number) 0.375 max 1 min *</EMISSIVE_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="EMI_X_RFL_LT_DV2" Node="X_RFL_LT_DV2">
+			<UseTemplate Name="ASOBO_GT_Material_Emissive_Code">
+				<EMISSIVE_CODE>(L:DH8D_RFL_LT, number) 16 / flr 2 % (L:DH8D_LT_DAY, number) 0.375 max 1 min *</EMISSIVE_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_DIRT_REGULAR_RFL" Node="X_DIRT_REGULAR_RFL">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(A:REGULAR DIRT PCT, percent over 100) 0.005 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_DIRT_RUNWAY_RFL" Node="X_DIRT_RUNWAY_RFL">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(A:RUNWAY DIRT PCT, percent over 100) 0.005 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="CLK_X_RFL_C_DOOR" Node="X_RFL_C_DOOR">
+			<MouseRect>
+				<IMCursorsInstances><IMDefault>Hand</IMDefault><IMDrag>Hand</IMDrag></IMCursorsInstances>
+				<IMMouseFlagsInstances><IMDefault>LeftSingle</IMDefault><IMDrag>Lock+Unlock</IMDrag></IMMouseFlagsInstances>
+				<IMTooltipsInstances><IMDefault><TooltipID>Refuel / defuel panel door</TooltipID></IMDefault></IMTooltipsInstances>
+				<Lock>False</Lock>
+				<LockFlagsTemporary>LeftSingle</LockFlagsTemporary>
+				<CallbackCode><IMCodeInstances><IMDefault>(M:Event) &apos;LeftSingle&apos; scmi 0 == if{ (L:DH8D_RFL_DOOR, number) 0 == (&gt;L:DH8D_RFL_DOOR, number) quit }</IMDefault><IMDrag>(M:Event) &apos;Lock&apos; scmi 0 == if{ (L:DH8D_RFL_DOOR, number) 0 == (&gt;L:DH8D_RFL_DOOR, number) quit }</IMDrag></IMCodeInstances></CallbackCode>
+			</MouseRect>
+		</Component>
+		<Component ID="CLK_X_RFL_C_HOSE" Node="X_RFL_C_HOSE">
+			<MouseRect>
+				<IMCursorsInstances><IMDefault>Hand</IMDefault><IMDrag>Hand</IMDrag></IMCursorsInstances>
+				<IMMouseFlagsInstances><IMDefault>LeftSingle</IMDefault><IMDrag>Lock+Unlock</IMDrag></IMMouseFlagsInstances>
+				<IMTooltipsInstances><IMDefault><TooltipID>Refuelling hose (connect / disconnect)</TooltipID></IMDefault></IMTooltipsInstances>
+				<Lock>False</Lock>
+				<LockFlagsTemporary>LeftSingle</LockFlagsTemporary>
+				<CallbackCode><IMCodeInstances><IMDefault>(M:Event) &apos;LeftSingle&apos; scmi 0 == if{ (L:DH8D_RFL_DOOR_P, number) 0.9 &gt; if{ (L:DH8D_RFL_HOSE, number) 0 == (&gt;L:DH8D_RFL_HOSE, number) } quit }</IMDefault><IMDrag>(M:Event) &apos;Lock&apos; scmi 0 == if{ (L:DH8D_RFL_DOOR_P, number) 0.9 &gt; if{ (L:DH8D_RFL_HOSE, number) 0 == (&gt;L:DH8D_RFL_HOSE, number) } quit }</IMDrag></IMCodeInstances></CallbackCode>
+			</MouseRect>
+		</Component>
+		<Component ID="CLK_X_RFL_C_SEL_0" Node="X_RFL_C_SEL_0">
+			<MouseRect>
+				<IMCursorsInstances><IMDefault>Hand</IMDefault><IMDrag>Hand</IMDrag></IMCursorsInstances>
+				<IMMouseFlagsInstances><IMDefault>LeftSingle+WheelUp+WheelDown</IMDefault><IMDrag>Lock+Unlock+WheelUp+WheelDown</IMDrag></IMMouseFlagsInstances>
+				<IMTooltipsInstances><IMDefault><TooltipID>Refuel / defuel selector: REFUEL</TooltipID></IMDefault></IMTooltipsInstances>
+				<Lock>False</Lock>
+				<LockFlagsTemporary>LeftSingle</LockFlagsTemporary>
+				<CallbackCode><IMCodeInstances><IMDefault>(M:Event) &apos;LeftSingle&apos; scmi 0 == if{ (L:DH8D_RFL_DOOR_P, number) 0.9 &gt; if{ -2 (&gt;L:DH8D_RFL_SEL, number) } quit } (M:Event) &apos;WheelUp&apos; scmi 0 == if{ (L:DH8D_RFL_DOOR_P, number) 0.9 &gt; if{ (L:DH8D_RFL_SEL, number) 1 + -2 max 2 min (&gt;L:DH8D_RFL_SEL, number) } quit } (M:Event) &apos;WheelDown&apos; scmi 0 == if{ (L:DH8D_RFL_DOOR_P, number) 0.9 &gt; if{ (L:DH8D_RFL_SEL, number) -1 + -2 max 2 min (&gt;L:DH8D_RFL_SEL, number) } quit }</IMDefault><IMDrag>(M:Event) &apos;Lock&apos; scmi 0 == if{ (L:DH8D_RFL_DOOR_P, number) 0.9 &gt; if{ -2 (&gt;L:DH8D_RFL_SEL, number) } quit } (M:Event) &apos;WheelUp&apos; scmi 0 == if{ (L:DH8D_RFL_DOOR_P, number) 0.9 &gt; if{ (L:DH8D_RFL_SEL, number) 1 + -2 max 2 min (&gt;L:DH8D_RFL_SEL, number) } quit } (M:Event) &apos;WheelDown&apos; scmi 0 == if{ (L:DH8D_RFL_DOOR_P, number) 0.9 &gt; if{ (L:DH8D_RFL_SEL, number) -1 + -2 max 2 min (&gt;L:DH8D_RFL_SEL, number) } quit }</IMDrag></IMCodeInstances></CallbackCode>
+			</MouseRect>
+		</Component>
+		<Component ID="CLK_X_RFL_C_SEL_1" Node="X_RFL_C_SEL_1">
+			<MouseRect>
+				<IMCursorsInstances><IMDefault>Hand</IMDefault><IMDrag>Hand</IMDrag></IMCursorsInstances>
+				<IMMouseFlagsInstances><IMDefault>LeftSingle+WheelUp+WheelDown</IMDefault><IMDrag>Lock+Unlock+WheelUp+WheelDown</IMDrag></IMMouseFlagsInstances>
+				<IMTooltipsInstances><IMDefault><TooltipID>Refuel / defuel selector: PRESELECT REFUEL</TooltipID></IMDefault></IMTooltipsInstances>
+				<Lock>False</Lock>
+				<LockFlagsTemporary>LeftSingle</LockFlagsTemporary>
+				<CallbackCode><IMCodeInstances><IMDefault>(M:Event) &apos;LeftSingle&apos; scmi 0 == if{ (L:DH8D_RFL_DOOR_P, number) 0.9 &gt; if{ -1 (&gt;L:DH8D_RFL_SEL, number) } quit } (M:Event) &apos;WheelUp&apos; scmi 0 == if{ (L:DH8D_RFL_DOOR_P, number) 0.9 &gt; if{ (L:DH8D_RFL_SEL, number) 1 + -2 max 2 min (&gt;L:DH8D_RFL_SEL, number) } quit } (M:Event) &apos;WheelDown&apos; scmi 0 == if{ (L:DH8D_RFL_DOOR_P, number) 0.9 &gt; if{ (L:DH8D_RFL_SEL, number) -1 + -2 max 2 min (&gt;L:DH8D_RFL_SEL, number) } quit }</IMDefault><IMDrag>(M:Event) &apos;Lock&apos; scmi 0 == if{ (L:DH8D_RFL_DOOR_P, number) 0.9 &gt; if{ -1 (&gt;L:DH8D_RFL_SEL, number) } quit } (M:Event) &apos;WheelUp&apos; scmi 0 == if{ (L:DH8D_RFL_DOOR_P, number) 0.9 &gt; if{ (L:DH8D_RFL_SEL, number) 1 + -2 max 2 min (&gt;L:DH8D_RFL_SEL, number) } quit } (M:Event) &apos;WheelDown&apos; scmi 0 == if{ (L:DH8D_RFL_DOOR_P, number) 0.9 &gt; if{ (L:DH8D_RFL_SEL, number) -1 + -2 max 2 min (&gt;L:DH8D_RFL_SEL, number) } quit }</IMDrag></IMCodeInstances></CallbackCode>
+			</MouseRect>
+		</Component>
+		<Component ID="CLK_X_RFL_C_SEL_2" Node="X_RFL_C_SEL_2">
+			<MouseRect>
+				<IMCursorsInstances><IMDefault>Hand</IMDefault><IMDrag>Hand</IMDrag></IMCursorsInstances>
+				<IMMouseFlagsInstances><IMDefault>LeftSingle+WheelUp+WheelDown</IMDefault><IMDrag>Lock+Unlock+WheelUp+WheelDown</IMDrag></IMMouseFlagsInstances>
+				<IMTooltipsInstances><IMDefault><TooltipID>Refuel / defuel selector: OFF</TooltipID></IMDefault></IMTooltipsInstances>
+				<Lock>False</Lock>
+				<LockFlagsTemporary>LeftSingle</LockFlagsTemporary>
+				<CallbackCode><IMCodeInstances><IMDefault>(M:Event) &apos;LeftSingle&apos; scmi 0 == if{ (L:DH8D_RFL_DOOR_P, number) 0.9 &gt; if{ 0 (&gt;L:DH8D_RFL_SEL, number) } quit } (M:Event) &apos;WheelUp&apos; scmi 0 == if{ (L:DH8D_RFL_DOOR_P, number) 0.9 &gt; if{ (L:DH8D_RFL_SEL, number) 1 + -2 max 2 min (&gt;L:DH8D_RFL_SEL, number) } quit } (M:Event) &apos;WheelDown&apos; scmi 0 == if{ (L:DH8D_RFL_DOOR_P, number) 0.9 &gt; if{ (L:DH8D_RFL_SEL, number) -1 + -2 max 2 min (&gt;L:DH8D_RFL_SEL, number) } quit }</IMDefault><IMDrag>(M:Event) &apos;Lock&apos; scmi 0 == if{ (L:DH8D_RFL_DOOR_P, number) 0.9 &gt; if{ 0 (&gt;L:DH8D_RFL_SEL, number) } quit } (M:Event) &apos;WheelUp&apos; scmi 0 == if{ (L:DH8D_RFL_DOOR_P, number) 0.9 &gt; if{ (L:DH8D_RFL_SEL, number) 1 + -2 max 2 min (&gt;L:DH8D_RFL_SEL, number) } quit } (M:Event) &apos;WheelDown&apos; scmi 0 == if{ (L:DH8D_RFL_DOOR_P, number) 0.9 &gt; if{ (L:DH8D_RFL_SEL, number) -1 + -2 max 2 min (&gt;L:DH8D_RFL_SEL, number) } quit }</IMDrag></IMCodeInstances></CallbackCode>
+			</MouseRect>
+		</Component>
+		<Component ID="CLK_X_RFL_C_SEL_3" Node="X_RFL_C_SEL_3">
+			<MouseRect>
+				<IMCursorsInstances><IMDefault>Hand</IMDefault><IMDrag>Hand</IMDrag></IMCursorsInstances>
+				<IMMouseFlagsInstances><IMDefault>LeftSingle+WheelUp+WheelDown</IMDefault><IMDrag>Lock+Unlock+WheelUp+WheelDown</IMDrag></IMMouseFlagsInstances>
+				<IMTooltipsInstances><IMDefault><TooltipID>Refuel / defuel selector: PRESELECT DEFUEL</TooltipID></IMDefault></IMTooltipsInstances>
+				<Lock>False</Lock>
+				<LockFlagsTemporary>LeftSingle</LockFlagsTemporary>
+				<CallbackCode><IMCodeInstances><IMDefault>(M:Event) &apos;LeftSingle&apos; scmi 0 == if{ (L:DH8D_RFL_DOOR_P, number) 0.9 &gt; if{ 1 (&gt;L:DH8D_RFL_SEL, number) } quit } (M:Event) &apos;WheelUp&apos; scmi 0 == if{ (L:DH8D_RFL_DOOR_P, number) 0.9 &gt; if{ (L:DH8D_RFL_SEL, number) 1 + -2 max 2 min (&gt;L:DH8D_RFL_SEL, number) } quit } (M:Event) &apos;WheelDown&apos; scmi 0 == if{ (L:DH8D_RFL_DOOR_P, number) 0.9 &gt; if{ (L:DH8D_RFL_SEL, number) -1 + -2 max 2 min (&gt;L:DH8D_RFL_SEL, number) } quit }</IMDefault><IMDrag>(M:Event) &apos;Lock&apos; scmi 0 == if{ (L:DH8D_RFL_DOOR_P, number) 0.9 &gt; if{ 1 (&gt;L:DH8D_RFL_SEL, number) } quit } (M:Event) &apos;WheelUp&apos; scmi 0 == if{ (L:DH8D_RFL_DOOR_P, number) 0.9 &gt; if{ (L:DH8D_RFL_SEL, number) 1 + -2 max 2 min (&gt;L:DH8D_RFL_SEL, number) } quit } (M:Event) &apos;WheelDown&apos; scmi 0 == if{ (L:DH8D_RFL_DOOR_P, number) 0.9 &gt; if{ (L:DH8D_RFL_SEL, number) -1 + -2 max 2 min (&gt;L:DH8D_RFL_SEL, number) } quit }</IMDrag></IMCodeInstances></CallbackCode>
+			</MouseRect>
+		</Component>
+		<Component ID="CLK_X_RFL_C_SEL_4" Node="X_RFL_C_SEL_4">
+			<MouseRect>
+				<IMCursorsInstances><IMDefault>Hand</IMDefault><IMDrag>Hand</IMDrag></IMCursorsInstances>
+				<IMMouseFlagsInstances><IMDefault>LeftSingle+WheelUp+WheelDown</IMDefault><IMDrag>Lock+Unlock+WheelUp+WheelDown</IMDrag></IMMouseFlagsInstances>
+				<IMTooltipsInstances><IMDefault><TooltipID>Refuel / defuel selector: DEFUEL</TooltipID></IMDefault></IMTooltipsInstances>
+				<Lock>False</Lock>
+				<LockFlagsTemporary>LeftSingle</LockFlagsTemporary>
+				<CallbackCode><IMCodeInstances><IMDefault>(M:Event) &apos;LeftSingle&apos; scmi 0 == if{ (L:DH8D_RFL_DOOR_P, number) 0.9 &gt; if{ 2 (&gt;L:DH8D_RFL_SEL, number) } quit } (M:Event) &apos;WheelUp&apos; scmi 0 == if{ (L:DH8D_RFL_DOOR_P, number) 0.9 &gt; if{ (L:DH8D_RFL_SEL, number) 1 + -2 max 2 min (&gt;L:DH8D_RFL_SEL, number) } quit } (M:Event) &apos;WheelDown&apos; scmi 0 == if{ (L:DH8D_RFL_DOOR_P, number) 0.9 &gt; if{ (L:DH8D_RFL_SEL, number) -1 + -2 max 2 min (&gt;L:DH8D_RFL_SEL, number) } quit }</IMDefault><IMDrag>(M:Event) &apos;Lock&apos; scmi 0 == if{ (L:DH8D_RFL_DOOR_P, number) 0.9 &gt; if{ 2 (&gt;L:DH8D_RFL_SEL, number) } quit } (M:Event) &apos;WheelUp&apos; scmi 0 == if{ (L:DH8D_RFL_DOOR_P, number) 0.9 &gt; if{ (L:DH8D_RFL_SEL, number) 1 + -2 max 2 min (&gt;L:DH8D_RFL_SEL, number) } quit } (M:Event) &apos;WheelDown&apos; scmi 0 == if{ (L:DH8D_RFL_DOOR_P, number) 0.9 &gt; if{ (L:DH8D_RFL_SEL, number) -1 + -2 max 2 min (&gt;L:DH8D_RFL_SEL, number) } quit }</IMDrag></IMCodeInstances></CallbackCode>
+			</MouseRect>
+		</Component>
+		<Component ID="CLK_X_RFL_C_SEL" Node="X_RFL_C_SEL">
+			<MouseRect>
+				<IMCursorsInstances><IMDefault>Hand</IMDefault><IMDrag>Hand</IMDrag></IMCursorsInstances>
+				<IMMouseFlagsInstances><IMDefault>LeftSingle+WheelUp+WheelDown</IMDefault><IMDrag>Lock+Unlock+WheelUp+WheelDown</IMDrag></IMMouseFlagsInstances>
+				<IMTooltipsInstances><IMDefault><TooltipID>Refuel / defuel selector (REFUEL / PRESELECT REFUEL / OFF / PRESELECT DEFUEL / DEFUEL)</TooltipID></IMDefault></IMTooltipsInstances>
+				<Lock>False</Lock>
+				<LockFlagsTemporary>LeftSingle</LockFlagsTemporary>
+				<CallbackCode><IMCodeInstances><IMDefault>(M:Event) &apos;LeftSingle&apos; scmi 0 == if{ (L:DH8D_RFL_DOOR_P, number) 0.9 &gt; if{ (M:RelativeX) 0 &gt; if{ (L:DH8D_RFL_SEL, number) 1 + -2 max 2 min (&gt;L:DH8D_RFL_SEL, number) } els{ (L:DH8D_RFL_SEL, number) -1 + -2 max 2 min (&gt;L:DH8D_RFL_SEL, number) } } quit } (M:Event) &apos;WheelUp&apos; scmi 0 == if{ (L:DH8D_RFL_DOOR_P, number) 0.9 &gt; if{ (L:DH8D_RFL_SEL, number) 1 + -2 max 2 min (&gt;L:DH8D_RFL_SEL, number) } quit } (M:Event) &apos;WheelDown&apos; scmi 0 == if{ (L:DH8D_RFL_DOOR_P, number) 0.9 &gt; if{ (L:DH8D_RFL_SEL, number) -1 + -2 max 2 min (&gt;L:DH8D_RFL_SEL, number) } quit }</IMDefault><IMDrag>(M:Event) &apos;Lock&apos; scmi 0 == if{ (L:DH8D_RFL_DOOR_P, number) 0.9 &gt; if{ (M:RelativeX) 0 &gt; if{ (L:DH8D_RFL_SEL, number) 1 + -2 max 2 min (&gt;L:DH8D_RFL_SEL, number) } els{ (L:DH8D_RFL_SEL, number) -1 + -2 max 2 min (&gt;L:DH8D_RFL_SEL, number) } } quit } (M:Event) &apos;WheelUp&apos; scmi 0 == if{ (L:DH8D_RFL_DOOR_P, number) 0.9 &gt; if{ (L:DH8D_RFL_SEL, number) 1 + -2 max 2 min (&gt;L:DH8D_RFL_SEL, number) } quit } (M:Event) &apos;WheelDown&apos; scmi 0 == if{ (L:DH8D_RFL_DOOR_P, number) 0.9 &gt; if{ (L:DH8D_RFL_SEL, number) -1 + -2 max 2 min (&gt;L:DH8D_RFL_SEL, number) } quit }</IMDrag></IMCodeInstances></CallbackCode>
+			</MouseRect>
+		</Component>
+		<Component ID="CLK_X_RFL_C_SW1_PRE" Node="X_RFL_C_SW1_PRE">
+			<MouseRect>
+				<IMCursorsInstances><IMDefault>Hand</IMDefault><IMDrag>Hand</IMDrag></IMCursorsInstances>
+				<IMMouseFlagsInstances><IMDefault>LeftSingle+LeftRelease</IMDefault><IMDrag>Lock+Unlock</IMDrag></IMMouseFlagsInstances>
+				<IMTooltipsInstances><IMDefault><TooltipID>Tank 1 refuel / defuel valve: PRECHECK (hold)</TooltipID></IMDefault></IMTooltipsInstances>
+				<Lock>False</Lock>
+				<LockFlagsTemporary>LeftSingle</LockFlagsTemporary>
+				<CallbackCode><IMCodeInstances><IMDefault>(M:Event) &apos;LeftSingle&apos; scmi 0 == if{ (L:DH8D_RFL_DOOR_P, number) 0.9 &gt; if{ 2 (&gt;L:DH8D_RFL_SW1, number) } quit } (M:Event) &apos;LeftRelease&apos; scmi 0 == if{ 1 (&gt;L:DH8D_RFL_SW1, number) quit }</IMDefault><IMDrag>(M:Event) &apos;Lock&apos; scmi 0 == if{ (L:DH8D_RFL_DOOR_P, number) 0.9 &gt; if{ 2 (&gt;L:DH8D_RFL_SW1, number) } quit } (M:Event) &apos;Unlock&apos; scmi 0 == if{ 1 (&gt;L:DH8D_RFL_SW1, number) quit }</IMDrag></IMCodeInstances></CallbackCode>
+			</MouseRect>
+		</Component>
+		<Component ID="CLK_X_RFL_C_SW1_OPEN" Node="X_RFL_C_SW1_OPEN">
+			<MouseRect>
+				<IMCursorsInstances><IMDefault>Hand</IMDefault><IMDrag>Hand</IMDrag></IMCursorsInstances>
+				<IMMouseFlagsInstances><IMDefault>LeftSingle</IMDefault><IMDrag>Lock+Unlock</IMDrag></IMMouseFlagsInstances>
+				<IMTooltipsInstances><IMDefault><TooltipID>Tank 1 refuel / defuel valve: OPEN</TooltipID></IMDefault></IMTooltipsInstances>
+				<Lock>False</Lock>
+				<LockFlagsTemporary>LeftSingle</LockFlagsTemporary>
+				<CallbackCode><IMCodeInstances><IMDefault>(M:Event) &apos;LeftSingle&apos; scmi 0 == if{ (L:DH8D_RFL_DOOR_P, number) 0.9 &gt; if{ 1 (&gt;L:DH8D_RFL_SW1, number) } quit }</IMDefault><IMDrag>(M:Event) &apos;Lock&apos; scmi 0 == if{ (L:DH8D_RFL_DOOR_P, number) 0.9 &gt; if{ 1 (&gt;L:DH8D_RFL_SW1, number) } quit }</IMDrag></IMCodeInstances></CallbackCode>
+			</MouseRect>
+		</Component>
+		<Component ID="CLK_X_RFL_C_SW1_CLOSE" Node="X_RFL_C_SW1_CLOSE">
+			<MouseRect>
+				<IMCursorsInstances><IMDefault>Hand</IMDefault><IMDrag>Hand</IMDrag></IMCursorsInstances>
+				<IMMouseFlagsInstances><IMDefault>LeftSingle</IMDefault><IMDrag>Lock+Unlock</IMDrag></IMMouseFlagsInstances>
+				<IMTooltipsInstances><IMDefault><TooltipID>Tank 1 refuel / defuel valve: CLOSE</TooltipID></IMDefault></IMTooltipsInstances>
+				<Lock>False</Lock>
+				<LockFlagsTemporary>LeftSingle</LockFlagsTemporary>
+				<CallbackCode><IMCodeInstances><IMDefault>(M:Event) &apos;LeftSingle&apos; scmi 0 == if{ (L:DH8D_RFL_DOOR_P, number) 0.9 &gt; if{ 0 (&gt;L:DH8D_RFL_SW1, number) } quit }</IMDefault><IMDrag>(M:Event) &apos;Lock&apos; scmi 0 == if{ (L:DH8D_RFL_DOOR_P, number) 0.9 &gt; if{ 0 (&gt;L:DH8D_RFL_SW1, number) } quit }</IMDrag></IMCodeInstances></CallbackCode>
+			</MouseRect>
+		</Component>
+		<Component ID="CLK_X_RFL_C_SW2_PRE" Node="X_RFL_C_SW2_PRE">
+			<MouseRect>
+				<IMCursorsInstances><IMDefault>Hand</IMDefault><IMDrag>Hand</IMDrag></IMCursorsInstances>
+				<IMMouseFlagsInstances><IMDefault>LeftSingle+LeftRelease</IMDefault><IMDrag>Lock+Unlock</IMDrag></IMMouseFlagsInstances>
+				<IMTooltipsInstances><IMDefault><TooltipID>Tank 2 refuel / defuel valve: PRECHECK (hold)</TooltipID></IMDefault></IMTooltipsInstances>
+				<Lock>False</Lock>
+				<LockFlagsTemporary>LeftSingle</LockFlagsTemporary>
+				<CallbackCode><IMCodeInstances><IMDefault>(M:Event) &apos;LeftSingle&apos; scmi 0 == if{ (L:DH8D_RFL_DOOR_P, number) 0.9 &gt; if{ 2 (&gt;L:DH8D_RFL_SW2, number) } quit } (M:Event) &apos;LeftRelease&apos; scmi 0 == if{ 1 (&gt;L:DH8D_RFL_SW2, number) quit }</IMDefault><IMDrag>(M:Event) &apos;Lock&apos; scmi 0 == if{ (L:DH8D_RFL_DOOR_P, number) 0.9 &gt; if{ 2 (&gt;L:DH8D_RFL_SW2, number) } quit } (M:Event) &apos;Unlock&apos; scmi 0 == if{ 1 (&gt;L:DH8D_RFL_SW2, number) quit }</IMDrag></IMCodeInstances></CallbackCode>
+			</MouseRect>
+		</Component>
+		<Component ID="CLK_X_RFL_C_SW2_OPEN" Node="X_RFL_C_SW2_OPEN">
+			<MouseRect>
+				<IMCursorsInstances><IMDefault>Hand</IMDefault><IMDrag>Hand</IMDrag></IMCursorsInstances>
+				<IMMouseFlagsInstances><IMDefault>LeftSingle</IMDefault><IMDrag>Lock+Unlock</IMDrag></IMMouseFlagsInstances>
+				<IMTooltipsInstances><IMDefault><TooltipID>Tank 2 refuel / defuel valve: OPEN</TooltipID></IMDefault></IMTooltipsInstances>
+				<Lock>False</Lock>
+				<LockFlagsTemporary>LeftSingle</LockFlagsTemporary>
+				<CallbackCode><IMCodeInstances><IMDefault>(M:Event) &apos;LeftSingle&apos; scmi 0 == if{ (L:DH8D_RFL_DOOR_P, number) 0.9 &gt; if{ 1 (&gt;L:DH8D_RFL_SW2, number) } quit }</IMDefault><IMDrag>(M:Event) &apos;Lock&apos; scmi 0 == if{ (L:DH8D_RFL_DOOR_P, number) 0.9 &gt; if{ 1 (&gt;L:DH8D_RFL_SW2, number) } quit }</IMDrag></IMCodeInstances></CallbackCode>
+			</MouseRect>
+		</Component>
+		<Component ID="CLK_X_RFL_C_SW2_CLOSE" Node="X_RFL_C_SW2_CLOSE">
+			<MouseRect>
+				<IMCursorsInstances><IMDefault>Hand</IMDefault><IMDrag>Hand</IMDrag></IMCursorsInstances>
+				<IMMouseFlagsInstances><IMDefault>LeftSingle</IMDefault><IMDrag>Lock+Unlock</IMDrag></IMMouseFlagsInstances>
+				<IMTooltipsInstances><IMDefault><TooltipID>Tank 2 refuel / defuel valve: CLOSE</TooltipID></IMDefault></IMTooltipsInstances>
+				<Lock>False</Lock>
+				<LockFlagsTemporary>LeftSingle</LockFlagsTemporary>
+				<CallbackCode><IMCodeInstances><IMDefault>(M:Event) &apos;LeftSingle&apos; scmi 0 == if{ (L:DH8D_RFL_DOOR_P, number) 0.9 &gt; if{ 0 (&gt;L:DH8D_RFL_SW2, number) } quit }</IMDefault><IMDrag>(M:Event) &apos;Lock&apos; scmi 0 == if{ (L:DH8D_RFL_DOOR_P, number) 0.9 &gt; if{ 0 (&gt;L:DH8D_RFL_SW2, number) } quit }</IMDrag></IMCodeInstances></CallbackCode>
+			</MouseRect>
+		</Component>
+		<Component ID="CLK_X_RFL_C_TEST_UP" Node="X_RFL_C_TEST_UP">
+			<MouseRect>
+				<IMCursorsInstances><IMDefault>Hand</IMDefault><IMDrag>Hand</IMDrag></IMCursorsInstances>
+				<IMMouseFlagsInstances><IMDefault>LeftSingle+LeftRelease</IMDefault><IMDrag>Lock+Unlock</IMDrag></IMMouseFlagsInstances>
+				<IMTooltipsInstances><IMDefault><TooltipID>Fuel quantity indicator: TEST (hold)</TooltipID></IMDefault></IMTooltipsInstances>
+				<Lock>False</Lock>
+				<LockFlagsTemporary>LeftSingle</LockFlagsTemporary>
+				<CallbackCode><IMCodeInstances><IMDefault>(M:Event) &apos;LeftSingle&apos; scmi 0 == if{ (L:DH8D_RFL_DOOR_P, number) 0.9 &gt; if{ 1 (&gt;L:DH8D_RFL_TEST, number) } quit } (M:Event) &apos;LeftRelease&apos; scmi 0 == if{ 0 (&gt;L:DH8D_RFL_TEST, number) quit }</IMDefault><IMDrag>(M:Event) &apos;Lock&apos; scmi 0 == if{ (L:DH8D_RFL_DOOR_P, number) 0.9 &gt; if{ 1 (&gt;L:DH8D_RFL_TEST, number) } quit } (M:Event) &apos;Unlock&apos; scmi 0 == if{ 0 (&gt;L:DH8D_RFL_TEST, number) quit }</IMDrag></IMCodeInstances></CallbackCode>
+			</MouseRect>
+		</Component>
+		<Component ID="CLK_X_RFL_C_TEST_DN" Node="X_RFL_C_TEST_DN">
+			<MouseRect>
+				<IMCursorsInstances><IMDefault>Hand</IMDefault><IMDrag>Hand</IMDrag></IMCursorsInstances>
+				<IMMouseFlagsInstances><IMDefault>LeftSingle+LeftRelease</IMDefault><IMDrag>Lock+Unlock</IMDrag></IMMouseFlagsInstances>
+				<IMTooltipsInstances><IMDefault><TooltipID>Fuel quantity indicator: RESET (hold)</TooltipID></IMDefault></IMTooltipsInstances>
+				<Lock>False</Lock>
+				<LockFlagsTemporary>LeftSingle</LockFlagsTemporary>
+				<CallbackCode><IMCodeInstances><IMDefault>(M:Event) &apos;LeftSingle&apos; scmi 0 == if{ (L:DH8D_RFL_DOOR_P, number) 0.9 &gt; if{ -1 (&gt;L:DH8D_RFL_TEST, number) } quit } (M:Event) &apos;LeftRelease&apos; scmi 0 == if{ 0 (&gt;L:DH8D_RFL_TEST, number) quit }</IMDefault><IMDrag>(M:Event) &apos;Lock&apos; scmi 0 == if{ (L:DH8D_RFL_DOOR_P, number) 0.9 &gt; if{ -1 (&gt;L:DH8D_RFL_TEST, number) } quit } (M:Event) &apos;Unlock&apos; scmi 0 == if{ 0 (&gt;L:DH8D_RFL_TEST, number) quit }</IMDrag></IMCodeInstances></CallbackCode>
+			</MouseRect>
+		</Component>
+		<Component ID="CLK_X_RFL_C_INCR_UP" Node="X_RFL_C_INCR_UP">
+			<MouseRect>
+				<IMCursorsInstances><IMDefault>Hand</IMDefault><IMDrag>Hand</IMDrag></IMCursorsInstances>
+				<IMMouseFlagsInstances><IMDefault>LeftSingle+LeftRelease</IMDefault><IMDrag>Lock+Unlock</IMDrag></IMMouseFlagsInstances>
+				<IMTooltipsInstances><IMDefault><TooltipID>Preselected fuel: INCR (hold)</TooltipID></IMDefault></IMTooltipsInstances>
+				<Lock>False</Lock>
+				<LockFlagsTemporary>LeftSingle</LockFlagsTemporary>
+				<CallbackCode><IMCodeInstances><IMDefault>(M:Event) &apos;LeftSingle&apos; scmi 0 == if{ (L:DH8D_RFL_DOOR_P, number) 0.9 &gt; if{ 1 (&gt;L:DH8D_RFL_INCR, number) } quit } (M:Event) &apos;LeftRelease&apos; scmi 0 == if{ 0 (&gt;L:DH8D_RFL_INCR, number) quit }</IMDefault><IMDrag>(M:Event) &apos;Lock&apos; scmi 0 == if{ (L:DH8D_RFL_DOOR_P, number) 0.9 &gt; if{ 1 (&gt;L:DH8D_RFL_INCR, number) } quit } (M:Event) &apos;Unlock&apos; scmi 0 == if{ 0 (&gt;L:DH8D_RFL_INCR, number) quit }</IMDrag></IMCodeInstances></CallbackCode>
+			</MouseRect>
+		</Component>
+		<Component ID="CLK_X_RFL_C_INCR_DN" Node="X_RFL_C_INCR_DN">
+			<MouseRect>
+				<IMCursorsInstances><IMDefault>Hand</IMDefault><IMDrag>Hand</IMDrag></IMCursorsInstances>
+				<IMMouseFlagsInstances><IMDefault>LeftSingle+LeftRelease</IMDefault><IMDrag>Lock+Unlock</IMDrag></IMMouseFlagsInstances>
+				<IMTooltipsInstances><IMDefault><TooltipID>Preselected fuel: DECR (hold)</TooltipID></IMDefault></IMTooltipsInstances>
+				<Lock>False</Lock>
+				<LockFlagsTemporary>LeftSingle</LockFlagsTemporary>
+				<CallbackCode><IMCodeInstances><IMDefault>(M:Event) &apos;LeftSingle&apos; scmi 0 == if{ (L:DH8D_RFL_DOOR_P, number) 0.9 &gt; if{ -1 (&gt;L:DH8D_RFL_INCR, number) } quit } (M:Event) &apos;LeftRelease&apos; scmi 0 == if{ 0 (&gt;L:DH8D_RFL_INCR, number) quit }</IMDefault><IMDrag>(M:Event) &apos;Lock&apos; scmi 0 == if{ (L:DH8D_RFL_DOOR_P, number) 0.9 &gt; if{ -1 (&gt;L:DH8D_RFL_INCR, number) } quit } (M:Event) &apos;Unlock&apos; scmi 0 == if{ 0 (&gt;L:DH8D_RFL_INCR, number) quit }</IMDrag></IMCodeInstances></CallbackCode>
+			</MouseRect>
+		</Component>
+		<Component ID="CLK_X_SIDE_LOCK_C" Node="X_SIDE_LOCK_C">
+			<MouseRect>
+				<IMCursorsInstances><IMDefault>Hand</IMDefault><IMDrag>Hand</IMDrag></IMCursorsInstances>
+				<IMMouseFlagsInstances><IMDefault>LeftSingle</IMDefault><IMDrag>Lock+Unlock</IMDrag></IMMouseFlagsInstances>
+				<IMTooltipsInstances><IMDefault><TooltipID>Nose gear ground lock handle (press, pull and turn / push back)</TooltipID></IMDefault></IMTooltipsInstances>
+				<Lock>False</Lock>
+				<LockFlagsTemporary>LeftSingle</LockFlagsTemporary>
+				<CallbackCode><IMCodeInstances><IMDefault>(M:Event) &apos;LeftSingle&apos; scmi 0 == if{ (A:SIM ON GROUND, bool) if{ (L:DH8D_NOSE_LOCK, number) 0 == (&gt;L:DH8D_NOSE_LOCK, number) } quit }</IMDefault><IMDrag>(M:Event) &apos;Lock&apos; scmi 0 == if{ (A:SIM ON GROUND, bool) if{ (L:DH8D_NOSE_LOCK, number) 0 == (&gt;L:DH8D_NOSE_LOCK, number) } quit }</IMDrag></IMCodeInstances></CallbackCode>
+			</MouseRect>
+		</Component>
+		
+		<Component ID="DH8D_BOOTS">
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_BT_F1_anim</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_BOOT_INF_F1, number) 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_IC_F1_anim</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_ICE_F1, number) 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_SH_F1_anim</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_ICE_SHED_F1, number) 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_BT_F2_anim</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_BOOT_INF_F2, number) 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_IC_F2_anim</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_ICE_F2, number) 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_SH_F2_anim</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_ICE_SHED_F2, number) 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_BT_L1_anim</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_BOOT_INF_L1, number) 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_IC_L1_anim</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_ICE_L1, number) 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_SH_L1_anim</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_ICE_SHED_L1, number) 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_BT_L2_anim</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_BOOT_INF_L2, number) 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_IC_L2_anim</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_ICE_L2, number) 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_SH_L2_anim</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_ICE_SHED_L2, number) 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_BT_L3_anim</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_BOOT_INF_L3, number) 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_IC_L3_anim</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_ICE_L3, number) 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_SH_L3_anim</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_ICE_SHED_L3, number) 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_BT_L4_anim</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_BOOT_INF_L4, number) 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_IC_L4_anim</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_ICE_L4, number) 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_SH_L4_anim</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_ICE_SHED_L4, number) 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_BT_L5_anim</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_BOOT_INF_L5, number) 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_IC_L5_anim</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_ICE_L5, number) 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_SH_L5_anim</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_ICE_SHED_L5, number) 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_BT_L6_anim</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_BOOT_INF_L6, number) 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_IC_L6_anim</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_ICE_L6, number) 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_SH_L6_anim</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_ICE_SHED_L6, number) 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_BT_L7_anim</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_BOOT_INF_L7, number) 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_IC_L7_anim</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_ICE_L7, number) 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_SH_L7_anim</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_ICE_SHED_L7, number) 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_BT_R1_anim</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_BOOT_INF_R1, number) 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_IC_R1_anim</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_ICE_R1, number) 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_SH_R1_anim</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_ICE_SHED_R1, number) 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_BT_R2_anim</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_BOOT_INF_R2, number) 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_IC_R2_anim</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_ICE_R2, number) 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_SH_R2_anim</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_ICE_SHED_R2, number) 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_BT_R3_anim</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_BOOT_INF_R3, number) 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_IC_R3_anim</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_ICE_R3, number) 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_SH_R3_anim</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_ICE_SHED_R3, number) 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_BT_R4_anim</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_BOOT_INF_R4, number) 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_IC_R4_anim</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_ICE_R4, number) 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_SH_R4_anim</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_ICE_SHED_R4, number) 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_BT_R5_anim</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_BOOT_INF_R5, number) 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_IC_R5_anim</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_ICE_R5, number) 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_SH_R5_anim</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_ICE_SHED_R5, number) 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_BT_R6_anim</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_BOOT_INF_R6, number) 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_IC_R6_anim</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_ICE_R6, number) 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_SH_R6_anim</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_ICE_SHED_R6, number) 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_BT_R7_anim</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_BOOT_INF_R7, number) 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_IC_R7_anim</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_ICE_R7, number) 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_SH_R7_anim</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_ICE_SHED_R7, number) 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_BT_L1_0" Node="X_BT_L1_0">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_BOOT_INF_L1, number) 0.01 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_BT_L1_1" Node="X_BT_L1_1">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_BOOT_INF_L1, number) 0.01 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_BT_L1_2" Node="X_BT_L1_2">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_BOOT_INF_L1, number) 0.01 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_BT_L1_3" Node="X_BT_L1_3">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_BOOT_INF_L1, number) 0.01 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_IC_L1" Node="X_IC_L1">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_ICE_L1, number) 0.03 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_SH_L1_0" Node="X_SH_L1_0">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_ICE_SHED_L1, number) 0.000 &gt; (L:DH8D_ICE_SHED_L1, number) 0.600 &lt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_SH_L1_1" Node="X_SH_L1_1">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_ICE_SHED_L1, number) 0.030 &gt; (L:DH8D_ICE_SHED_L1, number) 0.630 &lt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_SH_L1_2" Node="X_SH_L1_2">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_ICE_SHED_L1, number) 0.100 &gt; (L:DH8D_ICE_SHED_L1, number) 0.700 &lt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_SH_L1_3" Node="X_SH_L1_3">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_ICE_SHED_L1, number) 0.160 &gt; (L:DH8D_ICE_SHED_L1, number) 0.760 &lt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_SH_L1_4" Node="X_SH_L1_4">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_ICE_SHED_L1, number) 0.240 &gt; (L:DH8D_ICE_SHED_L1, number) 0.840 &lt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_BT_L2_0" Node="X_BT_L2_0">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_BOOT_INF_L2, number) 0.01 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_BT_L2_1" Node="X_BT_L2_1">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_BOOT_INF_L2, number) 0.01 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_BT_L2_2" Node="X_BT_L2_2">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_BOOT_INF_L2, number) 0.01 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_IC_L2" Node="X_IC_L2">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_ICE_L2, number) 0.03 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_SH_L2_0" Node="X_SH_L2_0">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_ICE_SHED_L2, number) 0.000 &gt; (L:DH8D_ICE_SHED_L2, number) 0.600 &lt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_SH_L2_1" Node="X_SH_L2_1">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_ICE_SHED_L2, number) 0.030 &gt; (L:DH8D_ICE_SHED_L2, number) 0.630 &lt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_SH_L2_2" Node="X_SH_L2_2">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_ICE_SHED_L2, number) 0.100 &gt; (L:DH8D_ICE_SHED_L2, number) 0.700 &lt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_SH_L2_3" Node="X_SH_L2_3">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_ICE_SHED_L2, number) 0.160 &gt; (L:DH8D_ICE_SHED_L2, number) 0.760 &lt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_SH_L2_4" Node="X_SH_L2_4">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_ICE_SHED_L2, number) 0.240 &gt; (L:DH8D_ICE_SHED_L2, number) 0.840 &lt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_BT_L3_0" Node="X_BT_L3_0">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_BOOT_INF_L3, number) 0.01 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_BT_L3_1" Node="X_BT_L3_1">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_BOOT_INF_L3, number) 0.01 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_BT_L3_2" Node="X_BT_L3_2">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_BOOT_INF_L3, number) 0.01 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_IC_L3" Node="X_IC_L3">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_ICE_L3, number) 0.03 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_SH_L3_0" Node="X_SH_L3_0">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_ICE_SHED_L3, number) 0.000 &gt; (L:DH8D_ICE_SHED_L3, number) 0.600 &lt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_SH_L3_1" Node="X_SH_L3_1">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_ICE_SHED_L3, number) 0.030 &gt; (L:DH8D_ICE_SHED_L3, number) 0.630 &lt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_SH_L3_2" Node="X_SH_L3_2">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_ICE_SHED_L3, number) 0.100 &gt; (L:DH8D_ICE_SHED_L3, number) 0.700 &lt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_SH_L3_3" Node="X_SH_L3_3">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_ICE_SHED_L3, number) 0.160 &gt; (L:DH8D_ICE_SHED_L3, number) 0.760 &lt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_SH_L3_4" Node="X_SH_L3_4">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_ICE_SHED_L3, number) 0.240 &gt; (L:DH8D_ICE_SHED_L3, number) 0.840 &lt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_BT_L4_0" Node="X_BT_L4_0">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_BOOT_INF_L4, number) 0.01 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_IC_L4" Node="X_IC_L4">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_ICE_L4, number) 0.03 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_SH_L4_0" Node="X_SH_L4_0">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_ICE_SHED_L4, number) 0.000 &gt; (L:DH8D_ICE_SHED_L4, number) 0.600 &lt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_SH_L4_1" Node="X_SH_L4_1">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_ICE_SHED_L4, number) 0.030 &gt; (L:DH8D_ICE_SHED_L4, number) 0.630 &lt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_SH_L4_2" Node="X_SH_L4_2">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_ICE_SHED_L4, number) 0.100 &gt; (L:DH8D_ICE_SHED_L4, number) 0.700 &lt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_SH_L4_3" Node="X_SH_L4_3">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_ICE_SHED_L4, number) 0.160 &gt; (L:DH8D_ICE_SHED_L4, number) 0.760 &lt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_SH_L4_4" Node="X_SH_L4_4">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_ICE_SHED_L4, number) 0.240 &gt; (L:DH8D_ICE_SHED_L4, number) 0.840 &lt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_BT_L5_0" Node="X_BT_L5_0">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_BOOT_INF_L5, number) 0.01 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_BT_L5_1" Node="X_BT_L5_1">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_BOOT_INF_L5, number) 0.01 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_BT_L5_2" Node="X_BT_L5_2">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_BOOT_INF_L5, number) 0.01 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_IC_L5" Node="X_IC_L5">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_ICE_L5, number) 0.03 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_SH_L5_0" Node="X_SH_L5_0">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_ICE_SHED_L5, number) 0.000 &gt; (L:DH8D_ICE_SHED_L5, number) 0.600 &lt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_SH_L5_1" Node="X_SH_L5_1">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_ICE_SHED_L5, number) 0.030 &gt; (L:DH8D_ICE_SHED_L5, number) 0.630 &lt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_SH_L5_2" Node="X_SH_L5_2">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_ICE_SHED_L5, number) 0.100 &gt; (L:DH8D_ICE_SHED_L5, number) 0.700 &lt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_SH_L5_3" Node="X_SH_L5_3">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_ICE_SHED_L5, number) 0.160 &gt; (L:DH8D_ICE_SHED_L5, number) 0.760 &lt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_SH_L5_4" Node="X_SH_L5_4">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_ICE_SHED_L5, number) 0.240 &gt; (L:DH8D_ICE_SHED_L5, number) 0.840 &lt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_BT_L6_0" Node="X_BT_L6_0">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_BOOT_INF_L6, number) 0.01 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_BT_L6_1" Node="X_BT_L6_1">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_BOOT_INF_L6, number) 0.01 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_BT_L6_2" Node="X_BT_L6_2">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_BOOT_INF_L6, number) 0.01 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_IC_L6" Node="X_IC_L6">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_ICE_L6, number) 0.03 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_SH_L6_0" Node="X_SH_L6_0">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_ICE_SHED_L6, number) 0.000 &gt; (L:DH8D_ICE_SHED_L6, number) 0.600 &lt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_SH_L6_1" Node="X_SH_L6_1">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_ICE_SHED_L6, number) 0.030 &gt; (L:DH8D_ICE_SHED_L6, number) 0.630 &lt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_SH_L6_2" Node="X_SH_L6_2">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_ICE_SHED_L6, number) 0.100 &gt; (L:DH8D_ICE_SHED_L6, number) 0.700 &lt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_SH_L6_3" Node="X_SH_L6_3">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_ICE_SHED_L6, number) 0.160 &gt; (L:DH8D_ICE_SHED_L6, number) 0.760 &lt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_SH_L6_4" Node="X_SH_L6_4">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_ICE_SHED_L6, number) 0.240 &gt; (L:DH8D_ICE_SHED_L6, number) 0.840 &lt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_BT_R1_0" Node="X_BT_R1_0">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_BOOT_INF_R1, number) 0.01 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_BT_R1_1" Node="X_BT_R1_1">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_BOOT_INF_R1, number) 0.01 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_BT_R1_2" Node="X_BT_R1_2">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_BOOT_INF_R1, number) 0.01 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_BT_R1_3" Node="X_BT_R1_3">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_BOOT_INF_R1, number) 0.01 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_IC_R1" Node="X_IC_R1">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_ICE_R1, number) 0.03 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_SH_R1_0" Node="X_SH_R1_0">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_ICE_SHED_R1, number) 0.000 &gt; (L:DH8D_ICE_SHED_R1, number) 0.600 &lt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_SH_R1_1" Node="X_SH_R1_1">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_ICE_SHED_R1, number) 0.030 &gt; (L:DH8D_ICE_SHED_R1, number) 0.630 &lt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_SH_R1_2" Node="X_SH_R1_2">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_ICE_SHED_R1, number) 0.100 &gt; (L:DH8D_ICE_SHED_R1, number) 0.700 &lt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_SH_R1_3" Node="X_SH_R1_3">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_ICE_SHED_R1, number) 0.160 &gt; (L:DH8D_ICE_SHED_R1, number) 0.760 &lt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_SH_R1_4" Node="X_SH_R1_4">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_ICE_SHED_R1, number) 0.240 &gt; (L:DH8D_ICE_SHED_R1, number) 0.840 &lt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_BT_R2_0" Node="X_BT_R2_0">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_BOOT_INF_R2, number) 0.01 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_BT_R2_1" Node="X_BT_R2_1">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_BOOT_INF_R2, number) 0.01 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_BT_R2_2" Node="X_BT_R2_2">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_BOOT_INF_R2, number) 0.01 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_IC_R2" Node="X_IC_R2">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_ICE_R2, number) 0.03 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_SH_R2_0" Node="X_SH_R2_0">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_ICE_SHED_R2, number) 0.000 &gt; (L:DH8D_ICE_SHED_R2, number) 0.600 &lt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_SH_R2_1" Node="X_SH_R2_1">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_ICE_SHED_R2, number) 0.030 &gt; (L:DH8D_ICE_SHED_R2, number) 0.630 &lt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_SH_R2_2" Node="X_SH_R2_2">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_ICE_SHED_R2, number) 0.100 &gt; (L:DH8D_ICE_SHED_R2, number) 0.700 &lt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_SH_R2_3" Node="X_SH_R2_3">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_ICE_SHED_R2, number) 0.160 &gt; (L:DH8D_ICE_SHED_R2, number) 0.760 &lt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_SH_R2_4" Node="X_SH_R2_4">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_ICE_SHED_R2, number) 0.240 &gt; (L:DH8D_ICE_SHED_R2, number) 0.840 &lt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_BT_R3_0" Node="X_BT_R3_0">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_BOOT_INF_R3, number) 0.01 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_BT_R3_1" Node="X_BT_R3_1">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_BOOT_INF_R3, number) 0.01 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_BT_R3_2" Node="X_BT_R3_2">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_BOOT_INF_R3, number) 0.01 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_IC_R3" Node="X_IC_R3">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_ICE_R3, number) 0.03 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_SH_R3_0" Node="X_SH_R3_0">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_ICE_SHED_R3, number) 0.000 &gt; (L:DH8D_ICE_SHED_R3, number) 0.600 &lt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_SH_R3_1" Node="X_SH_R3_1">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_ICE_SHED_R3, number) 0.030 &gt; (L:DH8D_ICE_SHED_R3, number) 0.630 &lt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_SH_R3_2" Node="X_SH_R3_2">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_ICE_SHED_R3, number) 0.100 &gt; (L:DH8D_ICE_SHED_R3, number) 0.700 &lt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_SH_R3_3" Node="X_SH_R3_3">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_ICE_SHED_R3, number) 0.160 &gt; (L:DH8D_ICE_SHED_R3, number) 0.760 &lt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_SH_R3_4" Node="X_SH_R3_4">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_ICE_SHED_R3, number) 0.240 &gt; (L:DH8D_ICE_SHED_R3, number) 0.840 &lt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_BT_R4_0" Node="X_BT_R4_0">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_BOOT_INF_R4, number) 0.01 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_IC_R4" Node="X_IC_R4">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_ICE_R4, number) 0.03 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_SH_R4_0" Node="X_SH_R4_0">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_ICE_SHED_R4, number) 0.000 &gt; (L:DH8D_ICE_SHED_R4, number) 0.600 &lt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_SH_R4_1" Node="X_SH_R4_1">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_ICE_SHED_R4, number) 0.030 &gt; (L:DH8D_ICE_SHED_R4, number) 0.630 &lt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_SH_R4_2" Node="X_SH_R4_2">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_ICE_SHED_R4, number) 0.100 &gt; (L:DH8D_ICE_SHED_R4, number) 0.700 &lt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_SH_R4_3" Node="X_SH_R4_3">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_ICE_SHED_R4, number) 0.160 &gt; (L:DH8D_ICE_SHED_R4, number) 0.760 &lt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_SH_R4_4" Node="X_SH_R4_4">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_ICE_SHED_R4, number) 0.240 &gt; (L:DH8D_ICE_SHED_R4, number) 0.840 &lt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_BT_R5_0" Node="X_BT_R5_0">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_BOOT_INF_R5, number) 0.01 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_BT_R5_1" Node="X_BT_R5_1">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_BOOT_INF_R5, number) 0.01 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_BT_R5_2" Node="X_BT_R5_2">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_BOOT_INF_R5, number) 0.01 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_IC_R5" Node="X_IC_R5">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_ICE_R5, number) 0.03 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_SH_R5_0" Node="X_SH_R5_0">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_ICE_SHED_R5, number) 0.000 &gt; (L:DH8D_ICE_SHED_R5, number) 0.600 &lt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_SH_R5_1" Node="X_SH_R5_1">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_ICE_SHED_R5, number) 0.030 &gt; (L:DH8D_ICE_SHED_R5, number) 0.630 &lt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_SH_R5_2" Node="X_SH_R5_2">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_ICE_SHED_R5, number) 0.100 &gt; (L:DH8D_ICE_SHED_R5, number) 0.700 &lt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_SH_R5_3" Node="X_SH_R5_3">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_ICE_SHED_R5, number) 0.160 &gt; (L:DH8D_ICE_SHED_R5, number) 0.760 &lt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_SH_R5_4" Node="X_SH_R5_4">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_ICE_SHED_R5, number) 0.240 &gt; (L:DH8D_ICE_SHED_R5, number) 0.840 &lt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_BT_R6_0" Node="X_BT_R6_0">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_BOOT_INF_R6, number) 0.01 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_BT_R6_1" Node="X_BT_R6_1">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_BOOT_INF_R6, number) 0.01 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_BT_R6_2" Node="X_BT_R6_2">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_BOOT_INF_R6, number) 0.01 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_IC_R6" Node="X_IC_R6">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_ICE_R6, number) 0.03 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_SH_R6_0" Node="X_SH_R6_0">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_ICE_SHED_R6, number) 0.000 &gt; (L:DH8D_ICE_SHED_R6, number) 0.600 &lt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_SH_R6_1" Node="X_SH_R6_1">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_ICE_SHED_R6, number) 0.030 &gt; (L:DH8D_ICE_SHED_R6, number) 0.630 &lt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_SH_R6_2" Node="X_SH_R6_2">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_ICE_SHED_R6, number) 0.100 &gt; (L:DH8D_ICE_SHED_R6, number) 0.700 &lt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_SH_R6_3" Node="X_SH_R6_3">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_ICE_SHED_R6, number) 0.160 &gt; (L:DH8D_ICE_SHED_R6, number) 0.760 &lt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_SH_R6_4" Node="X_SH_R6_4">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_ICE_SHED_R6, number) 0.240 &gt; (L:DH8D_ICE_SHED_R6, number) 0.840 &lt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_BT_F1_0" Node="X_BT_F1_0">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_BOOT_INF_F1, number) 0.01 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_BT_F1_1" Node="X_BT_F1_1">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_BOOT_INF_F1, number) 0.01 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_BT_F1_2" Node="X_BT_F1_2">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_BOOT_INF_F1, number) 0.01 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_IC_F1" Node="X_IC_F1">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_ICE_F1, number) 0.03 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_SH_F1_0" Node="X_SH_F1_0">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_ICE_SHED_F1, number) 0.000 &gt; (L:DH8D_ICE_SHED_F1, number) 0.600 &lt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_SH_F1_1" Node="X_SH_F1_1">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_ICE_SHED_F1, number) 0.030 &gt; (L:DH8D_ICE_SHED_F1, number) 0.630 &lt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_SH_F1_2" Node="X_SH_F1_2">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_ICE_SHED_F1, number) 0.100 &gt; (L:DH8D_ICE_SHED_F1, number) 0.700 &lt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_SH_F1_3" Node="X_SH_F1_3">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_ICE_SHED_F1, number) 0.160 &gt; (L:DH8D_ICE_SHED_F1, number) 0.760 &lt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_SH_F1_4" Node="X_SH_F1_4">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_ICE_SHED_F1, number) 0.240 &gt; (L:DH8D_ICE_SHED_F1, number) 0.840 &lt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_BT_F2_0" Node="X_BT_F2_0">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_BOOT_INF_F2, number) 0.01 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_BT_F2_1" Node="X_BT_F2_1">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_BOOT_INF_F2, number) 0.01 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_BT_F2_2" Node="X_BT_F2_2">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_BOOT_INF_F2, number) 0.01 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_IC_F2" Node="X_IC_F2">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_ICE_F2, number) 0.03 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_SH_F2_0" Node="X_SH_F2_0">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_ICE_SHED_F2, number) 0.000 &gt; (L:DH8D_ICE_SHED_F2, number) 0.600 &lt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_SH_F2_1" Node="X_SH_F2_1">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_ICE_SHED_F2, number) 0.030 &gt; (L:DH8D_ICE_SHED_F2, number) 0.630 &lt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_SH_F2_2" Node="X_SH_F2_2">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_ICE_SHED_F2, number) 0.100 &gt; (L:DH8D_ICE_SHED_F2, number) 0.700 &lt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_SH_F2_3" Node="X_SH_F2_3">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_ICE_SHED_F2, number) 0.160 &gt; (L:DH8D_ICE_SHED_F2, number) 0.760 &lt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_SH_F2_4" Node="X_SH_F2_4">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_ICE_SHED_F2, number) 0.240 &gt; (L:DH8D_ICE_SHED_F2, number) 0.840 &lt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_BT_L7_0" Node="X_BT_L7_0">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_BOOT_INF_L7, number) 0.01 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_IC_L7" Node="X_IC_L7">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_ICE_L7, number) 0.03 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_SH_L7_0" Node="X_SH_L7_0">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_ICE_SHED_L7, number) 0.000 &gt; (L:DH8D_ICE_SHED_L7, number) 0.600 &lt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_SH_L7_1" Node="X_SH_L7_1">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_ICE_SHED_L7, number) 0.030 &gt; (L:DH8D_ICE_SHED_L7, number) 0.630 &lt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_BT_R7_0" Node="X_BT_R7_0">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_BOOT_INF_R7, number) 0.01 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_IC_R7" Node="X_IC_R7">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_ICE_R7, number) 0.03 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_SH_R7_0" Node="X_SH_R7_0">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_ICE_SHED_R7, number) 0.000 &gt; (L:DH8D_ICE_SHED_R7, number) 0.600 &lt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_SH_R7_1" Node="X_SH_R7_1">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_ICE_SHED_R7, number) 0.030 &gt; (L:DH8D_ICE_SHED_R7, number) 0.630 &lt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<!-- BOOTS end -->
+		<Component ID="DH8D_RAIN_GLASS_EXT">
+			<!-- RAIN 22/12: windshield wiper mask state (material wiper1State) follows the wiper arms -->
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>DH8D_wiper_glass_L</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_WIPER_L_POS) 100 * 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>DH8D_wiper_glass_R</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_WIPER_R_POS) 100 * 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+		</Component>
+		
+		<Component ID="DH8D_VFX_SMOKE_0">
+			<UseTemplate Name="ASOBO_GT_FX">
+				<FX_GUID>{38428600-D14A-41A8-9FED-A7C815F89AEE}</FX_GUID>
+				<FX_CODE>(A:GEAR IS ON GROUND:0, Bool) (A:GEAR SKIDDING FACTOR:0, Number) 0 &gt; and (A:SURFACE CONDITION, Enum) 1 != and</FX_CODE>
+				<FX_CONTACT_POINT_ID>0</FX_CONTACT_POINT_ID>
+				<ENABLE_SURFACE_TYPE_0>CONCRETE</ENABLE_SURFACE_TYPE_0>
+				<ENABLE_SURFACE_TYPE_1>ASPHALT</ENABLE_SURFACE_TYPE_1>
+				<ENABLE_SURFACE_TYPE_2>BITUMINUS</ENABLE_SURFACE_TYPE_2>
+				<ENABLE_SURFACE_TYPE_3>MACADAM</ENABLE_SURFACE_TYPE_3>
+				<ENABLE_SURFACE_TYPE_4>TARMAC</ENABLE_SURFACE_TYPE_4>
+			</UseTemplate>
+		</Component>
+		<Component ID="DH8D_VFX_WET_0">
+			<UseTemplate Name="ASOBO_GT_FX">
+				<FX_GUID>{25736E7E-6F36-4046-91BC-9AFFCE737F28}</FX_GUID>
+				<FX_CODE>(A:GEAR IS ON GROUND:0, Bool) (A:GROUND VELOCITY, Knots) 8 &gt; and (A:SURFACE CONDITION, Enum) 1 == and</FX_CODE>
+				<FX_CONTACT_POINT_ID>0</FX_CONTACT_POINT_ID>
+				<DISABLE_SURFACE_TYPE_0>RIVER</DISABLE_SURFACE_TYPE_0>
+				<DISABLE_SURFACE_TYPE_1>WASTE_WATER</DISABLE_SURFACE_TYPE_1>
+				<DISABLE_SURFACE_TYPE_2>WATER</DISABLE_SURFACE_TYPE_2>
+				<DISABLE_SURFACE_TYPE_3>POND</DISABLE_SURFACE_TYPE_3>
+				<DISABLE_SURFACE_TYPE_4>LAKE</DISABLE_SURFACE_TYPE_4>
+				<DISABLE_SURFACE_TYPE_5>OCEAN</DISABLE_SURFACE_TYPE_5>
+				<DISABLE_SURFACE_TYPE_6>WATER_FSX</DISABLE_SURFACE_TYPE_6>
+			</UseTemplate>
+		</Component>
+		<Component ID="DH8D_VFX_DUST_0">
+			<UseTemplate Name="ASOBO_GT_FX">
+				<FX_GUID>{B563B75A-F2F0-4F09-8617-BE9F173BC8FB}</FX_GUID>
+				<FX_CODE>(A:GEAR IS ON GROUND:0, Bool) (A:GROUND VELOCITY, Knots) 5 &gt; and (A:SURFACE CONDITION, Enum) 1 != and</FX_CODE>
+				<FX_CONTACT_POINT_ID>0</FX_CONTACT_POINT_ID>
+				<ENABLE_SURFACE_TYPE_0>SAND</ENABLE_SURFACE_TYPE_0>
+				<ENABLE_SURFACE_TYPE_1>DIRT</ENABLE_SURFACE_TYPE_1>
+			</UseTemplate>
+		</Component>
+		<Component ID="DH8D_VFX_GRASS_0">
+			<UseTemplate Name="ASOBO_GT_FX">
+				<FX_GUID>{F3BD2906-EF27-406B-BB55-02FF0BBCEF01}</FX_GUID>
+				<FX_CODE>(A:GEAR IS ON GROUND:0, Bool) (A:GROUND VELOCITY, Knots) 5 &gt; and</FX_CODE>
+				<FX_CONTACT_POINT_ID>0</FX_CONTACT_POINT_ID>
+				<ENABLE_SURFACE_TYPE_0>GRASS</ENABLE_SURFACE_TYPE_0>
+			</UseTemplate>
+		</Component>
+		<Component ID="DH8D_VFX_SNOW_0">
+			<UseTemplate Name="ASOBO_GT_FX">
+				<FX_GUID>{883A007E-4DEE-4D3D-8081-55CC462986CA}</FX_GUID>
+				<FX_CODE>(A:GEAR IS ON GROUND:0, Bool) (A:GROUND VELOCITY, Knots) 5 &gt; and (A:SURFACE CONDITION, Enum) 1 != and</FX_CODE>
+				<FX_CONTACT_POINT_ID>0</FX_CONTACT_POINT_ID>
+				<ENABLE_SURFACE_TYPE_0>SNOW</ENABLE_SURFACE_TYPE_0>
+			</UseTemplate>
+		</Component>
+		<Component ID="DH8D_VFX_SMOKE_1">
+			<UseTemplate Name="ASOBO_GT_FX">
+				<FX_GUID>{38428600-D14A-41A8-9FED-A7C815F89AEE}</FX_GUID>
+				<FX_CODE>(A:GEAR IS ON GROUND:1, Bool) (A:GEAR SKIDDING FACTOR:1, Number) 0 &gt; and (A:SURFACE CONDITION, Enum) 1 != and</FX_CODE>
+				<FX_CONTACT_POINT_ID>1</FX_CONTACT_POINT_ID>
+				<ENABLE_SURFACE_TYPE_0>CONCRETE</ENABLE_SURFACE_TYPE_0>
+				<ENABLE_SURFACE_TYPE_1>ASPHALT</ENABLE_SURFACE_TYPE_1>
+				<ENABLE_SURFACE_TYPE_2>BITUMINUS</ENABLE_SURFACE_TYPE_2>
+				<ENABLE_SURFACE_TYPE_3>MACADAM</ENABLE_SURFACE_TYPE_3>
+				<ENABLE_SURFACE_TYPE_4>TARMAC</ENABLE_SURFACE_TYPE_4>
+			</UseTemplate>
+		</Component>
+		<Component ID="DH8D_VFX_WET_1">
+			<UseTemplate Name="ASOBO_GT_FX">
+				<FX_GUID>{25736E7E-6F36-4046-91BC-9AFFCE737F28}</FX_GUID>
+				<FX_CODE>(A:GEAR IS ON GROUND:1, Bool) (A:GROUND VELOCITY, Knots) 8 &gt; and (A:SURFACE CONDITION, Enum) 1 == and</FX_CODE>
+				<FX_CONTACT_POINT_ID>1</FX_CONTACT_POINT_ID>
+				<DISABLE_SURFACE_TYPE_0>RIVER</DISABLE_SURFACE_TYPE_0>
+				<DISABLE_SURFACE_TYPE_1>WASTE_WATER</DISABLE_SURFACE_TYPE_1>
+				<DISABLE_SURFACE_TYPE_2>WATER</DISABLE_SURFACE_TYPE_2>
+				<DISABLE_SURFACE_TYPE_3>POND</DISABLE_SURFACE_TYPE_3>
+				<DISABLE_SURFACE_TYPE_4>LAKE</DISABLE_SURFACE_TYPE_4>
+				<DISABLE_SURFACE_TYPE_5>OCEAN</DISABLE_SURFACE_TYPE_5>
+				<DISABLE_SURFACE_TYPE_6>WATER_FSX</DISABLE_SURFACE_TYPE_6>
+			</UseTemplate>
+		</Component>
+		<Component ID="DH8D_VFX_DUST_1">
+			<UseTemplate Name="ASOBO_GT_FX">
+				<FX_GUID>{B563B75A-F2F0-4F09-8617-BE9F173BC8FB}</FX_GUID>
+				<FX_CODE>(A:GEAR IS ON GROUND:1, Bool) (A:GROUND VELOCITY, Knots) 5 &gt; and (A:SURFACE CONDITION, Enum) 1 != and</FX_CODE>
+				<FX_CONTACT_POINT_ID>1</FX_CONTACT_POINT_ID>
+				<ENABLE_SURFACE_TYPE_0>SAND</ENABLE_SURFACE_TYPE_0>
+				<ENABLE_SURFACE_TYPE_1>DIRT</ENABLE_SURFACE_TYPE_1>
+			</UseTemplate>
+		</Component>
+		<Component ID="DH8D_VFX_GRASS_1">
+			<UseTemplate Name="ASOBO_GT_FX">
+				<FX_GUID>{F3BD2906-EF27-406B-BB55-02FF0BBCEF01}</FX_GUID>
+				<FX_CODE>(A:GEAR IS ON GROUND:1, Bool) (A:GROUND VELOCITY, Knots) 5 &gt; and</FX_CODE>
+				<FX_CONTACT_POINT_ID>1</FX_CONTACT_POINT_ID>
+				<ENABLE_SURFACE_TYPE_0>GRASS</ENABLE_SURFACE_TYPE_0>
+			</UseTemplate>
+		</Component>
+		<Component ID="DH8D_VFX_SNOW_1">
+			<UseTemplate Name="ASOBO_GT_FX">
+				<FX_GUID>{883A007E-4DEE-4D3D-8081-55CC462986CA}</FX_GUID>
+				<FX_CODE>(A:GEAR IS ON GROUND:1, Bool) (A:GROUND VELOCITY, Knots) 5 &gt; and (A:SURFACE CONDITION, Enum) 1 != and</FX_CODE>
+				<FX_CONTACT_POINT_ID>1</FX_CONTACT_POINT_ID>
+				<ENABLE_SURFACE_TYPE_0>SNOW</ENABLE_SURFACE_TYPE_0>
+			</UseTemplate>
+		</Component>
+		<Component ID="DH8D_VFX_SMOKE_2">
+			<UseTemplate Name="ASOBO_GT_FX">
+				<FX_GUID>{38428600-D14A-41A8-9FED-A7C815F89AEE}</FX_GUID>
+				<FX_CODE>(A:GEAR IS ON GROUND:2, Bool) (A:GEAR SKIDDING FACTOR:2, Number) 0 &gt; and (A:SURFACE CONDITION, Enum) 1 != and</FX_CODE>
+				<FX_CONTACT_POINT_ID>2</FX_CONTACT_POINT_ID>
+				<ENABLE_SURFACE_TYPE_0>CONCRETE</ENABLE_SURFACE_TYPE_0>
+				<ENABLE_SURFACE_TYPE_1>ASPHALT</ENABLE_SURFACE_TYPE_1>
+				<ENABLE_SURFACE_TYPE_2>BITUMINUS</ENABLE_SURFACE_TYPE_2>
+				<ENABLE_SURFACE_TYPE_3>MACADAM</ENABLE_SURFACE_TYPE_3>
+				<ENABLE_SURFACE_TYPE_4>TARMAC</ENABLE_SURFACE_TYPE_4>
+			</UseTemplate>
+		</Component>
+		<Component ID="DH8D_VFX_WET_2">
+			<UseTemplate Name="ASOBO_GT_FX">
+				<FX_GUID>{25736E7E-6F36-4046-91BC-9AFFCE737F28}</FX_GUID>
+				<FX_CODE>(A:GEAR IS ON GROUND:2, Bool) (A:GROUND VELOCITY, Knots) 8 &gt; and (A:SURFACE CONDITION, Enum) 1 == and</FX_CODE>
+				<FX_CONTACT_POINT_ID>2</FX_CONTACT_POINT_ID>
+				<DISABLE_SURFACE_TYPE_0>RIVER</DISABLE_SURFACE_TYPE_0>
+				<DISABLE_SURFACE_TYPE_1>WASTE_WATER</DISABLE_SURFACE_TYPE_1>
+				<DISABLE_SURFACE_TYPE_2>WATER</DISABLE_SURFACE_TYPE_2>
+				<DISABLE_SURFACE_TYPE_3>POND</DISABLE_SURFACE_TYPE_3>
+				<DISABLE_SURFACE_TYPE_4>LAKE</DISABLE_SURFACE_TYPE_4>
+				<DISABLE_SURFACE_TYPE_5>OCEAN</DISABLE_SURFACE_TYPE_5>
+				<DISABLE_SURFACE_TYPE_6>WATER_FSX</DISABLE_SURFACE_TYPE_6>
+			</UseTemplate>
+		</Component>
+		<Component ID="DH8D_VFX_DUST_2">
+			<UseTemplate Name="ASOBO_GT_FX">
+				<FX_GUID>{B563B75A-F2F0-4F09-8617-BE9F173BC8FB}</FX_GUID>
+				<FX_CODE>(A:GEAR IS ON GROUND:2, Bool) (A:GROUND VELOCITY, Knots) 5 &gt; and (A:SURFACE CONDITION, Enum) 1 != and</FX_CODE>
+				<FX_CONTACT_POINT_ID>2</FX_CONTACT_POINT_ID>
+				<ENABLE_SURFACE_TYPE_0>SAND</ENABLE_SURFACE_TYPE_0>
+				<ENABLE_SURFACE_TYPE_1>DIRT</ENABLE_SURFACE_TYPE_1>
+			</UseTemplate>
+		</Component>
+		<Component ID="DH8D_VFX_GRASS_2">
+			<UseTemplate Name="ASOBO_GT_FX">
+				<FX_GUID>{F3BD2906-EF27-406B-BB55-02FF0BBCEF01}</FX_GUID>
+				<FX_CODE>(A:GEAR IS ON GROUND:2, Bool) (A:GROUND VELOCITY, Knots) 5 &gt; and</FX_CODE>
+				<FX_CONTACT_POINT_ID>2</FX_CONTACT_POINT_ID>
+				<ENABLE_SURFACE_TYPE_0>GRASS</ENABLE_SURFACE_TYPE_0>
+			</UseTemplate>
+		</Component>
+		<Component ID="DH8D_VFX_SNOW_2">
+			<UseTemplate Name="ASOBO_GT_FX">
+				<FX_GUID>{883A007E-4DEE-4D3D-8081-55CC462986CA}</FX_GUID>
+				<FX_CODE>(A:GEAR IS ON GROUND:2, Bool) (A:GROUND VELOCITY, Knots) 5 &gt; and (A:SURFACE CONDITION, Enum) 1 != and</FX_CODE>
+				<FX_CONTACT_POINT_ID>2</FX_CONTACT_POINT_ID>
+				<ENABLE_SURFACE_TYPE_0>SNOW</ENABLE_SURFACE_TYPE_0>
+			</UseTemplate>
+		</Component>
+		<Component ID="DH8D_VFX_CONTRAIL_L" Node="X_FX_EXH_L">
+			<UseTemplate Name="ASOBO_GT_FX">
+				<FX_GUID>{F42CE638-11EB-4FC8-B9B0-111A220D681F}</FX_GUID>
+				<FX_CODE>(A:CONTRAILS CONDITIONS MET:1, Bool) (A:GENERAL ENG COMBUSTION:1, Bool) and</FX_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="DH8D_VFX_HEAT_L" Node="X_FX_EXH_L">
+			<UseTemplate Name="ASOBO_GT_FX">
+				<FX_GUID>{605EBB42-DA6B-4965-9199-9AE59BF7FD83}</FX_GUID>
+				<FX_CODE>(A:GENERAL ENG COMBUSTION:1, Bool)</FX_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="DH8D_VFX_PSNOW_L" Node="X_FX_PROP_L">
+			<UseTemplate Name="ASOBO_GT_FX">
+				<FX_GUID>{FE43D145-7ABF-4BB2-A3A6-C52161C4824A}</FX_GUID>
+				<FX_CODE>(A:PLANE ALT ABOVE GROUND MINUS CG, Feet) 12 &lt; (A:GENERAL ENG COMBUSTION:1, Bool) and (L:DH8D_ENG_TRQ1, number) 12 &gt; (L:DH8D_PROP_BETA1, number) -2 &lt; or and</FX_CODE>
+				<ENABLE_SURFACE_TYPE_0>SNOW</ENABLE_SURFACE_TYPE_0>
+			</UseTemplate>
+		</Component>
+		<Component ID="DH8D_VFX_PWET_L" Node="X_FX_PROP_L">
+			<UseTemplate Name="ASOBO_GT_FX">
+				<FX_GUID>{27ED6022-48AA-4BDC-895B-B662EB8ACE5F}</FX_GUID>
+				<FX_CODE>(A:PLANE ALT ABOVE GROUND MINUS CG, Feet) 12 &lt; (A:GENERAL ENG COMBUSTION:1, Bool) and (L:DH8D_ENG_TRQ1, number) 12 &gt; (L:DH8D_PROP_BETA1, number) -2 &lt; or and (A:SURFACE CONDITION, Enum) 1 == and</FX_CODE>
+				<ENABLE_SURFACE_TYPE_0>CONCRETE</ENABLE_SURFACE_TYPE_0>
+				<ENABLE_SURFACE_TYPE_1>ASPHALT</ENABLE_SURFACE_TYPE_1>
+				<ENABLE_SURFACE_TYPE_2>BITUMINUS</ENABLE_SURFACE_TYPE_2>
+				<ENABLE_SURFACE_TYPE_3>MACADAM</ENABLE_SURFACE_TYPE_3>
+				<ENABLE_SURFACE_TYPE_4>TARMAC</ENABLE_SURFACE_TYPE_4>
+				<DISABLE_SURFACE_TYPE_0>RIVER</DISABLE_SURFACE_TYPE_0>
+				<DISABLE_SURFACE_TYPE_1>WASTE_WATER</DISABLE_SURFACE_TYPE_1>
+				<DISABLE_SURFACE_TYPE_2>WATER</DISABLE_SURFACE_TYPE_2>
+				<DISABLE_SURFACE_TYPE_3>POND</DISABLE_SURFACE_TYPE_3>
+				<DISABLE_SURFACE_TYPE_4>LAKE</DISABLE_SURFACE_TYPE_4>
+				<DISABLE_SURFACE_TYPE_5>OCEAN</DISABLE_SURFACE_TYPE_5>
+				<DISABLE_SURFACE_TYPE_6>WATER_FSX</DISABLE_SURFACE_TYPE_6>
+			</UseTemplate>
+		</Component>
+		<Component ID="DH8D_VFX_PDUST_L" Node="X_FX_PROP_L">
+			<UseTemplate Name="ASOBO_GT_FX">
+				<FX_GUID>{4ECCFB30-736D-4944-8AA1-FCFCB74BBE84}</FX_GUID>
+				<FX_CODE>(A:PLANE ALT ABOVE GROUND MINUS CG, Feet) 12 &lt; (A:GENERAL ENG COMBUSTION:1, Bool) and (L:DH8D_ENG_TRQ1, number) 12 &gt; (L:DH8D_PROP_BETA1, number) -2 &lt; or and</FX_CODE>
+				<ENABLE_SURFACE_TYPE_0>DUST</ENABLE_SURFACE_TYPE_0>
+				<ENABLE_SURFACE_TYPE_1>SAND</ENABLE_SURFACE_TYPE_1>
+				<ENABLE_SURFACE_TYPE_2>GRAVEL</ENABLE_SURFACE_TYPE_2>
+			</UseTemplate>
+		</Component>
+		<Component ID="DH8D_VFX_CONTRAIL_R" Node="X_FX_EXH_R">
+			<UseTemplate Name="ASOBO_GT_FX">
+				<FX_GUID>{F42CE638-11EB-4FC8-B9B0-111A220D681F}</FX_GUID>
+				<FX_CODE>(A:CONTRAILS CONDITIONS MET:2, Bool) (A:GENERAL ENG COMBUSTION:2, Bool) and</FX_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="DH8D_VFX_HEAT_R" Node="X_FX_EXH_R">
+			<UseTemplate Name="ASOBO_GT_FX">
+				<FX_GUID>{605EBB42-DA6B-4965-9199-9AE59BF7FD83}</FX_GUID>
+				<FX_CODE>(A:GENERAL ENG COMBUSTION:2, Bool)</FX_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="DH8D_VFX_PSNOW_R" Node="X_FX_PROP_R">
+			<UseTemplate Name="ASOBO_GT_FX">
+				<FX_GUID>{FE43D145-7ABF-4BB2-A3A6-C52161C4824A}</FX_GUID>
+				<FX_CODE>(A:PLANE ALT ABOVE GROUND MINUS CG, Feet) 12 &lt; (A:GENERAL ENG COMBUSTION:2, Bool) and (L:DH8D_ENG_TRQ2, number) 12 &gt; (L:DH8D_PROP_BETA2, number) -2 &lt; or and</FX_CODE>
+				<ENABLE_SURFACE_TYPE_0>SNOW</ENABLE_SURFACE_TYPE_0>
+			</UseTemplate>
+		</Component>
+		<Component ID="DH8D_VFX_PWET_R" Node="X_FX_PROP_R">
+			<UseTemplate Name="ASOBO_GT_FX">
+				<FX_GUID>{27ED6022-48AA-4BDC-895B-B662EB8ACE5F}</FX_GUID>
+				<FX_CODE>(A:PLANE ALT ABOVE GROUND MINUS CG, Feet) 12 &lt; (A:GENERAL ENG COMBUSTION:2, Bool) and (L:DH8D_ENG_TRQ2, number) 12 &gt; (L:DH8D_PROP_BETA2, number) -2 &lt; or and (A:SURFACE CONDITION, Enum) 1 == and</FX_CODE>
+				<ENABLE_SURFACE_TYPE_0>CONCRETE</ENABLE_SURFACE_TYPE_0>
+				<ENABLE_SURFACE_TYPE_1>ASPHALT</ENABLE_SURFACE_TYPE_1>
+				<ENABLE_SURFACE_TYPE_2>BITUMINUS</ENABLE_SURFACE_TYPE_2>
+				<ENABLE_SURFACE_TYPE_3>MACADAM</ENABLE_SURFACE_TYPE_3>
+				<ENABLE_SURFACE_TYPE_4>TARMAC</ENABLE_SURFACE_TYPE_4>
+				<DISABLE_SURFACE_TYPE_0>RIVER</DISABLE_SURFACE_TYPE_0>
+				<DISABLE_SURFACE_TYPE_1>WASTE_WATER</DISABLE_SURFACE_TYPE_1>
+				<DISABLE_SURFACE_TYPE_2>WATER</DISABLE_SURFACE_TYPE_2>
+				<DISABLE_SURFACE_TYPE_3>POND</DISABLE_SURFACE_TYPE_3>
+				<DISABLE_SURFACE_TYPE_4>LAKE</DISABLE_SURFACE_TYPE_4>
+				<DISABLE_SURFACE_TYPE_5>OCEAN</DISABLE_SURFACE_TYPE_5>
+				<DISABLE_SURFACE_TYPE_6>WATER_FSX</DISABLE_SURFACE_TYPE_6>
+			</UseTemplate>
+		</Component>
+		<Component ID="DH8D_VFX_PDUST_R" Node="X_FX_PROP_R">
+			<UseTemplate Name="ASOBO_GT_FX">
+				<FX_GUID>{4ECCFB30-736D-4944-8AA1-FCFCB74BBE84}</FX_GUID>
+				<FX_CODE>(A:PLANE ALT ABOVE GROUND MINUS CG, Feet) 12 &lt; (A:GENERAL ENG COMBUSTION:2, Bool) and (L:DH8D_ENG_TRQ2, number) 12 &gt; (L:DH8D_PROP_BETA2, number) -2 &lt; or and</FX_CODE>
+				<ENABLE_SURFACE_TYPE_0>DUST</ENABLE_SURFACE_TYPE_0>
+				<ENABLE_SURFACE_TYPE_1>SAND</ENABLE_SURFACE_TYPE_1>
+				<ENABLE_SURFACE_TYPE_2>GRAVEL</ENABLE_SURFACE_TYPE_2>
+			</UseTemplate>
+		</Component>
+		<Component ID="DH8D_VFX_HEAT_APU" Node="X_FX_APU">
+			<UseTemplate Name="ASOBO_GT_FX">
+				<FX_GUID>{605EBB42-DA6B-4965-9199-9AE59BF7FD83}</FX_GUID>
+				<FX_CODE>(L:DH8D_APU_RPM, number) 40 &gt;</FX_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="DH8D_VFX_FFLAME_L" Node="X_FX_PIPE_L">
+			<UseTemplate Name="ASOBO_GT_FX">
+				<FX_GUID>{0BAD0F8F-9322-5CA3-A551-76C01C3022D2}</FX_GUID>
+				<FX_CODE>(L:DH8D_FFX_FLAME_1) 0.02 &gt;</FX_CODE>
+				<FX_GRAPH_PARAM_0>RATE, (L:DH8D_FFX_FLOW_1) 0.7 * 60 + (L:DH8D_FFX_FLAME_1) *</FX_GRAPH_PARAM_0>
+				<FX_GRAPH_PARAM_1>VEL, 3.2</FX_GRAPH_PARAM_1>
+				<FX_GRAPH_PARAM_2>WIND, (L:DH8D_FFX_FLOW_1) 0.32 * 22 min</FX_GRAPH_PARAM_2>
+				<FX_GRAPH_PARAM_3>LIFT, 1 (L:DH8D_FFX_FLOW_1) 30 / - 0.06 max (L:DH8D_FFX_FLAME_1) 0.4 * 0.6 + * 3.4 *</FX_GRAPH_PARAM_3>
+				<FX_GRAPH_PARAM_4>LIFE, 0.8 (L:DH8D_FFX_FLOW_1) 0.0075 * - 0.21 max (L:DH8D_FFX_FLAME_1) 0.5 * 0.5 + *</FX_GRAPH_PARAM_4>
+				<FX_GRAPH_PARAM_5>LEN, (L:DH8D_FFX_FLAME_1) 0.55 * 0.55 + (L:DH8D_FFX_FLOW_1) 60 / 1 min 1.5 * 1 + * 1 * (L:DH8D_FFX_SIZE) 0 &gt; if{ (L:DH8D_FFX_SIZE) } els{ 1 } *</FX_GRAPH_PARAM_5>
+				<FX_GRAPH_PARAM_6>WIDE, (L:DH8D_FFX_FLAME_1) 0.5 * 0.55 + 1 * (L:DH8D_FFX_SIZE) 0 &gt; if{ (L:DH8D_FFX_SIZE) } els{ 1 } *</FX_GRAPH_PARAM_6>
+				<FX_GRAPH_PARAM_7>HOLE, 0.1997</FX_GRAPH_PARAM_7>
+				<FX_GRAPH_PARAM_8>GAIN, (L:DH8D_FFX_GAIN) 0 &gt; if{ (L:DH8D_FFX_GAIN) } els{ 8 }</FX_GRAPH_PARAM_8>
+				<FX_GRAPH_PARAM_9>AXY, 0.0000</FX_GRAPH_PARAM_9>
+				<FX_GRAPH_PARAM_10>AXZ, -1.0000</FX_GRAPH_PARAM_10>
+			</UseTemplate>
+		</Component>
+		<Component ID="DH8D_VFX_FROOT_L" Node="X_FX_PIPE_L">
+			<UseTemplate Name="ASOBO_GT_FX">
+				<FX_GUID>{25DE067E-9AE8-517E-9926-A791B7BA7E33}</FX_GUID>
+				<FX_CODE>(L:DH8D_FFX_FLAME_1) 0.06 &gt;</FX_CODE>
+				<FX_GRAPH_PARAM_0>RATE, (L:DH8D_FFX_FLAME_1) 36 *</FX_GRAPH_PARAM_0>
+				<FX_GRAPH_PARAM_1>VEL, 2.88</FX_GRAPH_PARAM_1>
+				<FX_GRAPH_PARAM_2>WIND, (L:DH8D_FFX_FLOW_1) 0.32 * 22 min</FX_GRAPH_PARAM_2>
+				<FX_GRAPH_PARAM_3>LIFE, (L:DH8D_FFX_FLAME_1) 0.06 * 0.16 +</FX_GRAPH_PARAM_3>
+				<FX_GRAPH_PARAM_4>WIDE, (L:DH8D_FFX_FLAME_1) 0.4 * 0.7 + 0.9 * (L:DH8D_FFX_SIZE) 0 &gt; if{ (L:DH8D_FFX_SIZE) } els{ 1 } *</FX_GRAPH_PARAM_4>
+				<FX_GRAPH_PARAM_5>HOLE, 0.1997</FX_GRAPH_PARAM_5>
+				<FX_GRAPH_PARAM_6>GAIN, (L:DH8D_FFX_GAIN) 0 &gt; if{ (L:DH8D_FFX_GAIN) } els{ 8 }</FX_GRAPH_PARAM_6>
+				<FX_GRAPH_PARAM_7>AXY, 0.0000</FX_GRAPH_PARAM_7>
+				<FX_GRAPH_PARAM_8>AXZ, -1.0000</FX_GRAPH_PARAM_8>
+			</UseTemplate>
+		</Component>
+		<Component ID="DH8D_VFX_FSMOKE_L" Node="X_FX_PIPE_L">
+			<UseTemplate Name="ASOBO_GT_FX">
+				<FX_GUID>{A9BC8629-A221-5BD7-AE98-88C2772B8C8E}</FX_GUID>
+				<FX_CODE>(L:DH8D_FFX_SMOKE_1) 0.02 &gt;</FX_CODE>
+				<FX_GRAPH_PARAM_0>RATE, (L:DH8D_FFX_RATE_1)</FX_GRAPH_PARAM_0>
+				<FX_GRAPH_PARAM_1>FLOW, (L:DH8D_FFX_FLOW_1)</FX_GRAPH_PARAM_1>
+				<FX_GRAPH_PARAM_2>DARK, (L:DH8D_FFX_DARK_1)</FX_GRAPH_PARAM_2>
+				<FX_GRAPH_PARAM_3>SCALE, (L:DH8D_FFX_FLAME_1) 0.5 * 0.7 + 1 *</FX_GRAPH_PARAM_3>
+				<FX_GRAPH_PARAM_4>THICK, (L:DH8D_FFX_SMOKE_1) (L:DH8D_FFX_DARK_1) 0.3 * 0.7 + *</FX_GRAPH_PARAM_4>
+				<FX_GRAPH_PARAM_5>DIST, 1.6640 (L:DH8D_FFX_FLOW_1) 0.32 * 22 min 0.9 * + 0.8 (L:DH8D_FFX_FLOW_1) 0.0075 * - 0.21 max (L:DH8D_FFX_FLAME_1) 0.5 * 0.5 + * * (L:DH8D_FFX_FLAME_1) 5 * 1 min *</FX_GRAPH_PARAM_5>
+				<FX_GRAPH_PARAM_6>HIGH, 0.0000 1 (L:DH8D_FFX_FLOW_1) 30 / - 0.06 max (L:DH8D_FFX_FLAME_1) 0.4 * 0.6 + * 3.4 * 0.5 * + 0.8 (L:DH8D_FFX_FLOW_1) 0.0075 * - 0.21 max (L:DH8D_FFX_FLAME_1) 0.5 * 0.5 + * * (L:DH8D_FFX_FLAME_1) 5 * 1 min *</FX_GRAPH_PARAM_6>
+			</UseTemplate>
+		</Component>
+		<Component ID="DH8D_VFX_FFLAME_R" Node="X_FX_PIPE_R">
+			<UseTemplate Name="ASOBO_GT_FX">
+				<FX_GUID>{0BAD0F8F-9322-5CA3-A551-76C01C3022D2}</FX_GUID>
+				<FX_CODE>(L:DH8D_FFX_FLAME_2) 0.02 &gt;</FX_CODE>
+				<FX_GRAPH_PARAM_0>RATE, (L:DH8D_FFX_FLOW_2) 0.7 * 60 + (L:DH8D_FFX_FLAME_2) *</FX_GRAPH_PARAM_0>
+				<FX_GRAPH_PARAM_1>VEL, 3.2</FX_GRAPH_PARAM_1>
+				<FX_GRAPH_PARAM_2>WIND, (L:DH8D_FFX_FLOW_2) 0.32 * 22 min</FX_GRAPH_PARAM_2>
+				<FX_GRAPH_PARAM_3>LIFT, 1 (L:DH8D_FFX_FLOW_2) 30 / - 0.06 max (L:DH8D_FFX_FLAME_2) 0.4 * 0.6 + * 3.4 *</FX_GRAPH_PARAM_3>
+				<FX_GRAPH_PARAM_4>LIFE, 0.8 (L:DH8D_FFX_FLOW_2) 0.0075 * - 0.21 max (L:DH8D_FFX_FLAME_2) 0.5 * 0.5 + *</FX_GRAPH_PARAM_4>
+				<FX_GRAPH_PARAM_5>LEN, (L:DH8D_FFX_FLAME_2) 0.55 * 0.55 + (L:DH8D_FFX_FLOW_2) 60 / 1 min 1.5 * 1 + * 1 * (L:DH8D_FFX_SIZE) 0 &gt; if{ (L:DH8D_FFX_SIZE) } els{ 1 } *</FX_GRAPH_PARAM_5>
+				<FX_GRAPH_PARAM_6>WIDE, (L:DH8D_FFX_FLAME_2) 0.5 * 0.55 + 1 * (L:DH8D_FFX_SIZE) 0 &gt; if{ (L:DH8D_FFX_SIZE) } els{ 1 } *</FX_GRAPH_PARAM_6>
+				<FX_GRAPH_PARAM_7>HOLE, 0.1997</FX_GRAPH_PARAM_7>
+				<FX_GRAPH_PARAM_8>GAIN, (L:DH8D_FFX_GAIN) 0 &gt; if{ (L:DH8D_FFX_GAIN) } els{ 8 }</FX_GRAPH_PARAM_8>
+				<FX_GRAPH_PARAM_9>AXY, 0.0000</FX_GRAPH_PARAM_9>
+				<FX_GRAPH_PARAM_10>AXZ, -1.0000</FX_GRAPH_PARAM_10>
+			</UseTemplate>
+		</Component>
+		<Component ID="DH8D_VFX_FROOT_R" Node="X_FX_PIPE_R">
+			<UseTemplate Name="ASOBO_GT_FX">
+				<FX_GUID>{25DE067E-9AE8-517E-9926-A791B7BA7E33}</FX_GUID>
+				<FX_CODE>(L:DH8D_FFX_FLAME_2) 0.06 &gt;</FX_CODE>
+				<FX_GRAPH_PARAM_0>RATE, (L:DH8D_FFX_FLAME_2) 36 *</FX_GRAPH_PARAM_0>
+				<FX_GRAPH_PARAM_1>VEL, 2.88</FX_GRAPH_PARAM_1>
+				<FX_GRAPH_PARAM_2>WIND, (L:DH8D_FFX_FLOW_2) 0.32 * 22 min</FX_GRAPH_PARAM_2>
+				<FX_GRAPH_PARAM_3>LIFE, (L:DH8D_FFX_FLAME_2) 0.06 * 0.16 +</FX_GRAPH_PARAM_3>
+				<FX_GRAPH_PARAM_4>WIDE, (L:DH8D_FFX_FLAME_2) 0.4 * 0.7 + 0.9 * (L:DH8D_FFX_SIZE) 0 &gt; if{ (L:DH8D_FFX_SIZE) } els{ 1 } *</FX_GRAPH_PARAM_4>
+				<FX_GRAPH_PARAM_5>HOLE, 0.1997</FX_GRAPH_PARAM_5>
+				<FX_GRAPH_PARAM_6>GAIN, (L:DH8D_FFX_GAIN) 0 &gt; if{ (L:DH8D_FFX_GAIN) } els{ 8 }</FX_GRAPH_PARAM_6>
+				<FX_GRAPH_PARAM_7>AXY, 0.0000</FX_GRAPH_PARAM_7>
+				<FX_GRAPH_PARAM_8>AXZ, -1.0000</FX_GRAPH_PARAM_8>
+			</UseTemplate>
+		</Component>
+		<Component ID="DH8D_VFX_FSMOKE_R" Node="X_FX_PIPE_R">
+			<UseTemplate Name="ASOBO_GT_FX">
+				<FX_GUID>{A9BC8629-A221-5BD7-AE98-88C2772B8C8E}</FX_GUID>
+				<FX_CODE>(L:DH8D_FFX_SMOKE_2) 0.02 &gt;</FX_CODE>
+				<FX_GRAPH_PARAM_0>RATE, (L:DH8D_FFX_RATE_2)</FX_GRAPH_PARAM_0>
+				<FX_GRAPH_PARAM_1>FLOW, (L:DH8D_FFX_FLOW_2)</FX_GRAPH_PARAM_1>
+				<FX_GRAPH_PARAM_2>DARK, (L:DH8D_FFX_DARK_2)</FX_GRAPH_PARAM_2>
+				<FX_GRAPH_PARAM_3>SCALE, (L:DH8D_FFX_FLAME_2) 0.5 * 0.7 + 1 *</FX_GRAPH_PARAM_3>
+				<FX_GRAPH_PARAM_4>THICK, (L:DH8D_FFX_SMOKE_2) (L:DH8D_FFX_DARK_2) 0.3 * 0.7 + *</FX_GRAPH_PARAM_4>
+				<FX_GRAPH_PARAM_5>DIST, 1.6640 (L:DH8D_FFX_FLOW_2) 0.32 * 22 min 0.9 * + 0.8 (L:DH8D_FFX_FLOW_2) 0.0075 * - 0.21 max (L:DH8D_FFX_FLAME_2) 0.5 * 0.5 + * * (L:DH8D_FFX_FLAME_2) 5 * 1 min *</FX_GRAPH_PARAM_5>
+				<FX_GRAPH_PARAM_6>HIGH, 0.0000 1 (L:DH8D_FFX_FLOW_2) 30 / - 0.06 max (L:DH8D_FFX_FLAME_2) 0.4 * 0.6 + * 3.4 * 0.5 * + 0.8 (L:DH8D_FFX_FLOW_2) 0.0075 * - 0.21 max (L:DH8D_FFX_FLAME_2) 0.5 * 0.5 + * * (L:DH8D_FFX_FLAME_2) 5 * 1 min *</FX_GRAPH_PARAM_6>
+			</UseTemplate>
+		</Component>
+		<Component ID="DH8D_VFX_FFLAME_APU" Node="X_FX_PIPE_APU">
+			<UseTemplate Name="ASOBO_GT_FX">
+				<FX_GUID>{0BAD0F8F-9322-5CA3-A551-76C01C3022D2}</FX_GUID>
+				<FX_CODE>(L:DH8D_FFX_FLAME_A) 0.02 &gt;</FX_CODE>
+				<FX_GRAPH_PARAM_0>RATE, (L:DH8D_FFX_FLOW_A) 1.3 * 46 + (L:DH8D_FFX_FLAME_A) *</FX_GRAPH_PARAM_0>
+				<FX_GRAPH_PARAM_1>VEL, 1.9</FX_GRAPH_PARAM_1>
+				<FX_GRAPH_PARAM_2>WIND, (L:DH8D_FFX_FLOW_A) 0.32 * 15 min</FX_GRAPH_PARAM_2>
+				<FX_GRAPH_PARAM_3>LIFT, 1 (L:DH8D_FFX_FLOW_A) 30 / - 0.06 max (L:DH8D_FFX_FLAME_A) 0.4 * 0.6 + * 2.52151 *</FX_GRAPH_PARAM_3>
+				<FX_GRAPH_PARAM_4>LIFE, 0.8 (L:DH8D_FFX_FLOW_A) 0.0075 * - 0.21 max (L:DH8D_FFX_FLAME_A) 0.5 * 0.5 + *</FX_GRAPH_PARAM_4>
+				<FX_GRAPH_PARAM_5>LEN, (L:DH8D_FFX_FLAME_A) 0.55 * 0.55 + (L:DH8D_FFX_FLOW_A) 60 / 1 min 1.5 * 1 + * 0.85 * (L:DH8D_FFX_SIZE) 0 &gt; if{ (L:DH8D_FFX_SIZE) } els{ 1 } *</FX_GRAPH_PARAM_5>
+				<FX_GRAPH_PARAM_6>WIDE, (L:DH8D_FFX_FLAME_A) 0.5 * 0.55 + 0.55 * (L:DH8D_FFX_SIZE) 0 &gt; if{ (L:DH8D_FFX_SIZE) } els{ 1 } *</FX_GRAPH_PARAM_6>
+				<FX_GRAPH_PARAM_7>HOLE, 0.0671</FX_GRAPH_PARAM_7>
+				<FX_GRAPH_PARAM_8>GAIN, (L:DH8D_FFX_GAIN) 0 &gt; if{ (L:DH8D_FFX_GAIN) } els{ 8 }</FX_GRAPH_PARAM_8>
+				<FX_GRAPH_PARAM_9>AXY, 0.6306</FX_GRAPH_PARAM_9>
+				<FX_GRAPH_PARAM_10>AXZ, -0.7761</FX_GRAPH_PARAM_10>
+			</UseTemplate>
+		</Component>
+		<Component ID="DH8D_VFX_FROOT_APU" Node="X_FX_PIPE_APU">
+			<UseTemplate Name="ASOBO_GT_FX">
+				<FX_GUID>{25DE067E-9AE8-517E-9926-A791B7BA7E33}</FX_GUID>
+				<FX_CODE>(L:DH8D_FFX_FLAME_A) 0.06 &gt;</FX_CODE>
+				<FX_GRAPH_PARAM_0>RATE, (L:DH8D_FFX_FLAME_A) 36 *</FX_GRAPH_PARAM_0>
+				<FX_GRAPH_PARAM_1>VEL, 1.71</FX_GRAPH_PARAM_1>
+				<FX_GRAPH_PARAM_2>WIND, (L:DH8D_FFX_FLOW_A) 0.32 * 15 min</FX_GRAPH_PARAM_2>
+				<FX_GRAPH_PARAM_3>LIFE, (L:DH8D_FFX_FLAME_A) 0.06 * 0.16 +</FX_GRAPH_PARAM_3>
+				<FX_GRAPH_PARAM_4>WIDE, (L:DH8D_FFX_FLAME_A) 0.4 * 0.7 + 0.495 * (L:DH8D_FFX_SIZE) 0 &gt; if{ (L:DH8D_FFX_SIZE) } els{ 1 } *</FX_GRAPH_PARAM_4>
+				<FX_GRAPH_PARAM_5>HOLE, 0.0671</FX_GRAPH_PARAM_5>
+				<FX_GRAPH_PARAM_6>GAIN, (L:DH8D_FFX_GAIN) 0 &gt; if{ (L:DH8D_FFX_GAIN) } els{ 8 }</FX_GRAPH_PARAM_6>
+				<FX_GRAPH_PARAM_7>AXY, 0.6306</FX_GRAPH_PARAM_7>
+				<FX_GRAPH_PARAM_8>AXZ, -0.7761</FX_GRAPH_PARAM_8>
+			</UseTemplate>
+		</Component>
+		<Component ID="DH8D_VFX_FSMOKE_APU" Node="X_FX_PIPE_APU">
+			<UseTemplate Name="ASOBO_GT_FX">
+				<FX_GUID>{A9BC8629-A221-5BD7-AE98-88C2772B8C8E}</FX_GUID>
+				<FX_CODE>(L:DH8D_FFX_SMOKE_A) 0.02 &gt;</FX_CODE>
+				<FX_GRAPH_PARAM_0>RATE, (L:DH8D_FFX_RATE_A)</FX_GRAPH_PARAM_0>
+				<FX_GRAPH_PARAM_1>FLOW, (L:DH8D_FFX_FLOW_A)</FX_GRAPH_PARAM_1>
+				<FX_GRAPH_PARAM_2>DARK, (L:DH8D_FFX_DARK_A)</FX_GRAPH_PARAM_2>
+				<FX_GRAPH_PARAM_3>SCALE, (L:DH8D_FFX_FLAME_A) 0.5 * 0.7 + 0.685 *</FX_GRAPH_PARAM_3>
+				<FX_GRAPH_PARAM_4>THICK, (L:DH8D_FFX_SMOKE_A) (L:DH8D_FFX_DARK_A) 0.3 * 0.7 + *</FX_GRAPH_PARAM_4>
+				<FX_GRAPH_PARAM_5>DIST, 0.7668 (L:DH8D_FFX_FLOW_A) 0.32 * 15 min 0.9 * + 0.8 (L:DH8D_FFX_FLOW_A) 0.0075 * - 0.21 max (L:DH8D_FFX_FLAME_A) 0.5 * 0.5 + * * (L:DH8D_FFX_FLAME_A) 5 * 1 min *</FX_GRAPH_PARAM_5>
+				<FX_GRAPH_PARAM_6>HIGH, 0.6230 1 (L:DH8D_FFX_FLOW_A) 30 / - 0.06 max (L:DH8D_FFX_FLAME_A) 0.4 * 0.6 + * 2.52151 * 0.5 * + 0.8 (L:DH8D_FFX_FLOW_A) 0.0075 * - 0.21 max (L:DH8D_FFX_FLAME_A) 0.5 * 0.5 + * * (L:DH8D_FFX_FLAME_A) 5 * 1 min *</FX_GRAPH_PARAM_6>
+			</UseTemplate>
+		</Component>
+		<!-- DH8D_VFX end -->
+		<!-- WINDOWS begin (tools/win_layers.py) -->
+		<Component ID="DH8D_WINDOW_LAYERS">
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>DH8D_RAIN_GLASS_X_WL_W0_a</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_WFX_WL_W0, number) 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>DH8D_RAIN_GLASS_X_WL_W1_a</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_WFX_WL_W1, number) 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>DH8D_RAIN_GLASS_X_WL_W2_a</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_WFX_WL_W2, number) 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>DH8D_RAIN_GLASS_X_WL_W3_a</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_WFX_WL_W3, number) 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>DH8D_RAIN_GLASS_X_WL_M0_a</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_WFX_WL_M0, number) 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>DH8D_RAIN_GLASS_X_WL_M1_a</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_WFX_WL_M1, number) 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>DH8D_RAIN_GLASS_X_WL_H2_a</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_WFX_WL_H2, number) 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>DH8D_RAIN_GLASS_X_WR_W0_a</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_WFX_WR_W0, number) 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>DH8D_RAIN_GLASS_X_WR_W1_a</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_WFX_WR_W1, number) 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>DH8D_RAIN_GLASS_X_WR_W2_a</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_WFX_WR_W2, number) 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>DH8D_RAIN_GLASS_X_WR_W3_a</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_WFX_WR_W3, number) 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>DH8D_RAIN_GLASS_X_WR_M0_a</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_WFX_WR_M0, number) 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>DH8D_RAIN_GLASS_X_WR_M1_a</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_WFX_WR_M1, number) 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>DH8D_RAIN_GLASS_X_WR_H2_a</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_WFX_WR_H2, number) 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>DH8D_RAIN_GLASS_X_SF_W0_a</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_WFX_SF_W0, number) 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>DH8D_RAIN_GLASS_X_SF_W1_a</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_WFX_SF_W1, number) 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>DH8D_RAIN_GLASS_X_SF_M0_a</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_WFX_SF_M0, number) 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>DH8D_RAIN_GLASS_X_SF_H0_a</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_WFX_SF_H0, number) 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>DH8D_RAIN_GLASS_X_SA_W0_a</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_WFX_SA_W0, number) 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>DH8D_RAIN_GLASS_X_SA_W1_a</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_WFX_SA_W1, number) 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>DH8D_RAIN_GLASS_X_SA_M0_a</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_WFX_SA_M0, number) 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>DH8D_RAIN_GLASS_X_SA_H0_a</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_WFX_SA_H0, number) 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>DH8D_RAIN_GLASS_X_SR_W0_a</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_WFX_SR_W0, number) 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>DH8D_RAIN_GLASS_X_SR_W1_a</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_WFX_SR_W1, number) 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>DH8D_RAIN_GLASS_X_SR_M0_a</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_WFX_SR_M0, number) 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>DH8D_RAIN_GLASS_X_SR_H0_a</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_WFX_SR_H0, number) 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_DH8D_RAIN_GLASS_X_WL_RIME" Node="DH8D_RAIN_GLASS_X_WL_RIME">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(A:CAMERA STATE, enum) 2 != (L:DH8D_WFX_WL_O, number) 1 == and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_DH8D_RAIN_GLASS_X_WL_FROST" Node="DH8D_RAIN_GLASS_X_WL_FROST">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(A:CAMERA STATE, enum) 2 != (L:DH8D_WFX_WL_O, number) 2 == and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_DH8D_RAIN_GLASS_X_WL_FILM" Node="DH8D_RAIN_GLASS_X_WL_FILM">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(A:CAMERA STATE, enum) 2 != (L:DH8D_WFX_WL_A, number) 0 &gt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_DH8D_RAIN_GLASS_X_WL_HAZE" Node="DH8D_RAIN_GLASS_X_WL_HAZE">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(A:CAMERA STATE, enum) 2 != (L:DH8D_WFX_WL_I, number) 0 &gt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_DH8D_RAIN_GLASS_X_WR_RIME" Node="DH8D_RAIN_GLASS_X_WR_RIME">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(A:CAMERA STATE, enum) 2 != (L:DH8D_WFX_WR_O, number) 1 == and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_DH8D_RAIN_GLASS_X_WR_FROST" Node="DH8D_RAIN_GLASS_X_WR_FROST">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(A:CAMERA STATE, enum) 2 != (L:DH8D_WFX_WR_O, number) 2 == and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_DH8D_RAIN_GLASS_X_WR_FILM" Node="DH8D_RAIN_GLASS_X_WR_FILM">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(A:CAMERA STATE, enum) 2 != (L:DH8D_WFX_WR_A, number) 0 &gt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_DH8D_RAIN_GLASS_X_WR_HAZE" Node="DH8D_RAIN_GLASS_X_WR_HAZE">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(A:CAMERA STATE, enum) 2 != (L:DH8D_WFX_WR_I, number) 0 &gt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_DH8D_RAIN_GLASS_X_SF_RIME" Node="DH8D_RAIN_GLASS_X_SF_RIME">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(A:CAMERA STATE, enum) 2 != (L:DH8D_WFX_SF_O, number) 1 == and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_DH8D_RAIN_GLASS_X_SF_FROST" Node="DH8D_RAIN_GLASS_X_SF_FROST">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(A:CAMERA STATE, enum) 2 != (L:DH8D_WFX_SF_O, number) 2 == and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_DH8D_RAIN_GLASS_X_SF_FILM" Node="DH8D_RAIN_GLASS_X_SF_FILM">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(A:CAMERA STATE, enum) 2 != (L:DH8D_WFX_SF_A, number) 0 &gt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_DH8D_RAIN_GLASS_X_SF_HAZE" Node="DH8D_RAIN_GLASS_X_SF_HAZE">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(A:CAMERA STATE, enum) 2 != (L:DH8D_WFX_SF_I, number) 0 &gt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_DH8D_RAIN_GLASS_X_SA_RIME" Node="DH8D_RAIN_GLASS_X_SA_RIME">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(A:CAMERA STATE, enum) 2 != (L:DH8D_WFX_SA_O, number) 1 == and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_DH8D_RAIN_GLASS_X_SA_FROST" Node="DH8D_RAIN_GLASS_X_SA_FROST">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(A:CAMERA STATE, enum) 2 != (L:DH8D_WFX_SA_O, number) 2 == and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_DH8D_RAIN_GLASS_X_SA_FILM" Node="DH8D_RAIN_GLASS_X_SA_FILM">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(A:CAMERA STATE, enum) 2 != (L:DH8D_WFX_SA_A, number) 0 &gt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_DH8D_RAIN_GLASS_X_SA_HAZE" Node="DH8D_RAIN_GLASS_X_SA_HAZE">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(A:CAMERA STATE, enum) 2 != (L:DH8D_WFX_SA_I, number) 0 &gt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_DH8D_RAIN_GLASS_X_SR_RIME" Node="DH8D_RAIN_GLASS_X_SR_RIME">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(A:CAMERA STATE, enum) 2 != (L:DH8D_WFX_SR_O, number) 1 == and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_DH8D_RAIN_GLASS_X_SR_FROST" Node="DH8D_RAIN_GLASS_X_SR_FROST">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(A:CAMERA STATE, enum) 2 != (L:DH8D_WFX_SR_O, number) 2 == and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_DH8D_RAIN_GLASS_X_SR_FILM" Node="DH8D_RAIN_GLASS_X_SR_FILM">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(A:CAMERA STATE, enum) 2 != (L:DH8D_WFX_SR_A, number) 0 &gt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_DH8D_RAIN_GLASS_X_SR_HAZE" Node="DH8D_RAIN_GLASS_X_SR_HAZE">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(A:CAMERA STATE, enum) 2 != (L:DH8D_WFX_SR_I, number) 0 &gt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<!-- WINDOWS end -->
+		<!-- FX PARTS begin (tools/fx_parts.py) -->
+		<Component ID="VIS_X_HAL_AL" Node="X_HAL_AL">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_HAL_APPR_L, number) 0.004 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="EMI_X_HAL_AL" Node="X_HAL_AL">
+			<UseTemplate Name="ASOBO_GT_Material_Emissive_Code">
+				<DONT_OVERRIDE_BASE_EMISSIVE>True</DONT_OVERRIDE_BASE_EMISSIVE>
+				<EMISSIVE_CODE>(L:DH8D_HAL_APPR_L, number)</EMISSIVE_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_HAL_AR" Node="X_HAL_AR">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_HAL_APPR_R, number) 0.004 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="EMI_X_HAL_AR" Node="X_HAL_AR">
+			<UseTemplate Name="ASOBO_GT_Material_Emissive_Code">
+				<DONT_OVERRIDE_BASE_EMISSIVE>True</DONT_OVERRIDE_BASE_EMISSIVE>
+				<EMISSIVE_CODE>(L:DH8D_HAL_APPR_R, number)</EMISSIVE_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_HAL_FL" Node="X_HAL_FL">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_HAL_FLARE_L, number) 0.004 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="EMI_X_HAL_FL" Node="X_HAL_FL">
+			<UseTemplate Name="ASOBO_GT_Material_Emissive_Code">
+				<DONT_OVERRIDE_BASE_EMISSIVE>True</DONT_OVERRIDE_BASE_EMISSIVE>
+				<EMISSIVE_CODE>(L:DH8D_HAL_FLARE_L, number)</EMISSIVE_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_HAL_FR" Node="X_HAL_FR">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_HAL_FLARE_R, number) 0.004 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="EMI_X_HAL_FR" Node="X_HAL_FR">
+			<UseTemplate Name="ASOBO_GT_Material_Emissive_Code">
+				<DONT_OVERRIDE_BASE_EMISSIVE>True</DONT_OVERRIDE_BASE_EMISSIVE>
+				<EMISSIVE_CODE>(L:DH8D_HAL_FLARE_R, number)</EMISSIVE_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_HAL_unit" Node="X_HAL_unit">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_OPT_LDG_HAL, number) 0.5 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_LDG_led" Node="X_LDG_led">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_OPT_LDG_HAL, number) 0.5 &lt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_LDG_cover" Node="X_LDG_cover">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_OPT_LDG_HAL, number) 0.5 &lt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_HAL_T" Node="X_HAL_T">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_HAL_TAXI, number) 0.004 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="EMI_X_HAL_T" Node="X_HAL_T">
+			<UseTemplate Name="ASOBO_GT_Material_Emissive_Code">
+				<DONT_OVERRIDE_BASE_EMISSIVE>True</DONT_OVERRIDE_BASE_EMISSIVE>
+				<EMISSIVE_CODE>(L:DH8D_HAL_TAXI, number)</EMISSIVE_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_FFX_SOOT_L" Node="X_FFX_SOOT_L">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_FFX_SOOT_1, number) 0.01 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="ANIM_X_FFX_SOOT_L">
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_FFX_SOOT_L_a</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_FFX_SOOT_1, number) 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_FFX_HOT_L" Node="X_FFX_HOT_L">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_FFX_GLOW_1, number) 0.01 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="EMI_X_FFX_HOT_L" Node="X_FFX_HOT_L">
+			<UseTemplate Name="ASOBO_GT_Material_Emissive_Code">
+				<DONT_OVERRIDE_BASE_EMISSIVE>True</DONT_OVERRIDE_BASE_EMISSIVE>
+				<EMISSIVE_CODE>(L:DH8D_FFX_GLOW_1, number) (L:DH8D_LT_DAY, number) 0.375 max 1 min *</EMISSIVE_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_FFX_SOOT_R" Node="X_FFX_SOOT_R">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_FFX_SOOT_2, number) 0.01 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="ANIM_X_FFX_SOOT_R">
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_FFX_SOOT_R_a</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_FFX_SOOT_2, number) 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_FFX_HOT_R" Node="X_FFX_HOT_R">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_FFX_GLOW_2, number) 0.01 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="EMI_X_FFX_HOT_R" Node="X_FFX_HOT_R">
+			<UseTemplate Name="ASOBO_GT_Material_Emissive_Code">
+				<DONT_OVERRIDE_BASE_EMISSIVE>True</DONT_OVERRIDE_BASE_EMISSIVE>
+				<EMISSIVE_CODE>(L:DH8D_FFX_GLOW_2, number) (L:DH8D_LT_DAY, number) 0.375 max 1 min *</EMISSIVE_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_FFX_HOT_A" Node="X_FFX_HOT_A">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_FFX_GLOW_A, number) 0.01 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="EMI_X_FFX_HOT_A" Node="X_FFX_HOT_A">
+			<UseTemplate Name="ASOBO_GT_Material_Emissive_Code">
+				<DONT_OVERRIDE_BASE_EMISSIVE>True</DONT_OVERRIDE_BASE_EMISSIVE>
+				<EMISSIVE_CODE>(L:DH8D_FFX_GLOW_A, number) (L:DH8D_LT_DAY, number) 0.375 max 1 min *</EMISSIVE_CODE>
+			</UseTemplate>
+		</Component>
+		<!-- FX PARTS end -->
+		<Component ID="X_DET_door_room" Node="X_DET_door_room">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_CAB_SHOW, bool) !</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="X_DET_door_inner_RF" Node="X_DET_door_inner_RF">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_CAB_SHOW, bool) !</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="X_DET_door_inner_LH" Node="X_DET_door_inner_LH">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_CAB_SHOW, bool) !</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="X_DET_door_inner_RH" Node="X_DET_door_inner_RH">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_CAB_SHOW, bool) !</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="X_DET_door_lip" Node="X_DET_door_lip">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_CAB_SHOW, bool) !</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="X_DET_cabin_blind" Node="X_DET_cabin_blind">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_CAB_SHOW, bool) !</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="DH8D_DOOR_HANDLES">
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_DET_handle_doorLH_wing1_anim</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_DOOR_H1, number) 100 * 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_DET_handle_doorRH_wing1_anim</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_DOOR_H5, number) 100 * 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_DET_handle_doorRF_wing1_anim</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_DOOR_H3, number) 100 * 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_DET_handle_doorC_wing1_anim</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_DOOR_H2, number) 100 * 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_SIDE_HANDLE_arm_anim</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_DOOR_H0, number) 100 * 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_HDL_EX_anim</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_DOOR_H4, number) 100 * 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_EXIT_U_anim</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_DOOR_SVC_FWD, number) 100 * 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>X_EXIT_L_anim</ANIM_NAME>
+				<ANIM_CODE>(L:DH8D_DOOR_EXIT_LOW, number) 100 * 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>0</ANIM_LAG>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_EXIT_U_in" Node="X_EXIT_U_in">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_DOOR_SVC_FWD, number) 0.002 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_EXIT_L_in" Node="X_EXIT_L_in">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_DOOR_SVC_FWD, number) 0.002 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_EXIT_JAMB" Node="X_EXIT_JAMB">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_DOOR_SVC_FWD, number) 0.002 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_EXIT_U_pan" Node="X_EXIT_U_pan">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_DOOR_SVC_FWD, number) 0.002 &gt; (L:DH8D_CAB_SHOW, bool) ! and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_EXIT_L_pan" Node="X_EXIT_L_pan">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_DOOR_SVC_FWD, number) 0.002 &gt; (L:DH8D_CAB_SHOW, bool) ! and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_EXIT_ROOM" Node="X_EXIT_ROOM">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_DOOR_SVC_FWD, number) 0.002 &gt; (L:DH8D_CAB_SHOW, bool) ! and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_DIRT_REGULAR_EXU" Node="X_DIRT_REGULAR_EXU">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(A:REGULAR DIRT PCT, percent over 100) 0.005 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_DIRT_REGULAR_EXL" Node="X_DIRT_REGULAR_EXL">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(A:REGULAR DIRT PCT, percent over 100) 0.005 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_DIRT_RUNWAY_EXU" Node="X_DIRT_RUNWAY_EXU">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(A:RUNWAY DIRT PCT, percent over 100) 0.005 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_DIRT_RUNWAY_EXL" Node="X_DIRT_RUNWAY_EXL">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(A:RUNWAY DIRT PCT, percent over 100) 0.005 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_DET_cabin_blind_EXU" Node="X_DET_cabin_blind_EXU">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_CAB_SHOW, bool) !</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_X_DET_cabin_blind_EXL" Node="X_DET_cabin_blind_EXL">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:DH8D_CAB_SHOW, bool) !</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+	</Behaviors>
+</ModelInfo>

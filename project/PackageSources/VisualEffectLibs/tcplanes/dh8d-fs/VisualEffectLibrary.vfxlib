@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<VisualEffectLibrary Version="1.0.0">
+	<VisualEffect File="DH8D_FIRE_FLAME"/>
+	<VisualEffect File="DH8D_FIRE_ROOT"/>
+	<VisualEffect File="DH8D_FIRE_SMOKE"/>
+</VisualEffectLibrary>
